@@ -5,7 +5,7 @@
 window.JOURNEY = [
 //  {y:1990, k:"career",    t:"Joins CSIR-NEERI, Nagpur",                         d:"Research & development in environmental engineering and computer applications (Dec 1990 – Jun 1996)."},
 //  {y:1996, k:"career",    t:"Joins CSIR-CBRI, Roorkee",                          d:"Structural Engineering Group, rising through Scientist, Senior, Principal and Senior Principal Scientist. MBA, Nagpur University."},
- {y:2000, k:"education", t:"M.E. (Civil Engineering), Nagpur University",       d:"Same year: S&T support for repair and rehabilitation after the Chamoli (Garhwal) earthquake."},
+ {y:1999, k:"education", t:"M.E. (Civil Engineering), Nagpur University",       d:"Same year: S&T support for repair and rehabilitation after the Chamoli (Garhwal) earthquake."},
  {y:2002, k:"landmark",  t:"Post-Bhuj earthquake rehabilitation, Gujarat",      d:"Repair of earthquake-damaged health-care, industrial and public buildings across Gujarat."},
  {y:2010, k:"landmark",  t:"Book: Earthquake Resistant Design & Construction Practices", d:"CSIR-CBRI reference for practising engineers; one of 20 books and editions to date."},
  {y:2012, k:"leadership",t:"Secretary, Indian Society of Earthquake Technology", d:"ISET, 2012–2017; confined-masonry full-scale testing programme begins (2012–17)."},

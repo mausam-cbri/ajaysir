@@ -70,6 +70,14 @@ window.PROJECTS = {
  ],
  "rnd": [
   {
+   "text": "Seismic Performance Evaluation of 3D Printed Concrete Buildings with Integrated Climate Resilience, CSIR sponsored research project, Host Institute, International Institute of Information Technology, Hyderabad, 2026",
+   "year": "2026",
+   "agencies": [
+    "CSIR"
+   ],
+   "title": "Seismic Performance Evaluation of 3D Printed Concrete Buildings with Integrated Climate Resilience, CSIR sponsored research project, Host Institute, International Institute of Information Technology, Hyderabad"
+  },
+  {
    "text": "Risk Assessment of Towns in Indian Himalayan Region: Uttarakhand and Himachal Pradesh, National Disaster Management Authority (NDMA), Ministry of Home Affairs, Government of India, New Delhi, 2025",
    "year": "2025",
    "agencies": [
@@ -685,16 +693,16 @@ window.PROJECTS = {
    "title": "Structural Integrity Test on 1/5th Scale Model of Core Support Structure"
   },
   {
-   "text": "Seismic Vulnerability of Building in Urban Area (Sponsor: DST, ), 2003.",
+   "text": "Seismic Vulnerability of Building in Jabalpur Urban Area (Sponsor: DST, New Delhi), 2003.",
    "year": "2003",
-   "sponsor": "DST",
-   "title": "Seismic Vulnerability of Building in Urban Area"
+   "sponsor": "DST, New Delhi",
+   "title": "Seismic Vulnerability of Building in Jabalpur Urban Area"
   },
   {
-   "text": "Projects on Repair and Re-strengthening of Earthquake Damaged Buildings/Structures in (Sponsor : IOCL), 2003",
+   "text": "Projects on Repair and Re-strengthening of Earthquake Damaged Buildings/Structures in Gujarat (Sponsor : IOCL), 2003",
    "year": "2003",
    "sponsor": "IOCL",
-   "title": "Projects on Repair and Re-strengthening of Earthquake Damaged Buildings/Structures in"
+   "title": "Projects on Repair and Re-strengthening of Earthquake Damaged Buildings/Structures in Gujarat"
   },
   {
    "text": "Inspection of Plant and Township Buildings for Assessment of Damages caused by Earthquake and Suggesting Remedial Measures (Sponsor : KRIBHCO, Surat), 2003",
@@ -709,9 +717,9 @@ window.PROJECTS = {
    "title": "Earthquake Behaviour of Masonry and Prefabricated Buildings"
   },
   {
-   "text": "Development and Repair of RC Near Surface Depositories for Disposal of Radioactive Wastes (Sponsor: BARC, ), 2002.",
+   "text": "Development and Repair of RC Near Surface Depositories for Disposal of Radioactive Wastes (Sponsor: BARC, New Delhi), 2002.",
    "year": "2002",
-   "sponsor": "BARC",
+   "sponsor": "BARC, New Delhi",
    "title": "Development and Repair of RC Near Surface Depositories for Disposal of Radioactive Wastes"
   },
   {
@@ -1014,20 +1022,20 @@ window.PROJECTS = {
    "title": "Remedial Measures for Restoration of Damaged Buildings at IOCL, Gandhidham"
   },
   {
-   "text": "Investigation of Damages of IOCL Buildings caused by Earthquake & suggesting measures at IOCL, , 2002.",
+   "text": "Investigation of Damages of IOCL Buildings caused by Earthquake & suggesting measures at IOCL, Rajkot, 2002.",
    "year": "2002",
    "agencies": [
     "IOCL"
    ],
-   "title": "Investigation of Damages of IOCL Buildings caused by Earthquake & suggesting measures at IOCL"
+   "title": "Investigation of Damages of IOCL Buildings caused by Earthquake & suggesting measures at IOCL, Rajkot"
   },
   {
-   "text": "Checking of Structural Integrity of Indian Oil Nagar, Noida including pipeline office building at NOIDA, IOCL, , 2002.",
+   "text": "Checking of Structural Integrity of Indian Oil Nagar, Noida including pipeline office building at NOIDA, IOCL, New Delhi, 2002.",
    "year": "2002",
    "agencies": [
     "IOCL"
    ],
-   "title": "Checking of Structural Integrity of Indian Oil Nagar, Noida including pipeline office building at NOIDA, IOCL"
+   "title": "Checking of Structural Integrity of Indian Oil Nagar, Noida including pipeline office building at NOIDA, IOCL, New Delhi"
   },
   {
    "text": "Strengthening measures for PVKL’s control room building at Kandla, Jamnagar, 2002.",
@@ -1043,17 +1051,17 @@ window.PROJECTS = {
    "title": "Remedial measures for restoration of damaged buildings of IOCL at Ahmedabad"
   },
   {
-   "text": "Checking of Design Basis with regard to Earthquake forces, IOCL, , 2002.",
+   "text": "Checking of Design Basis with regard to Earthquake forces, IOCL, New Delhi, 2002.",
    "year": "2002",
    "agencies": [
     "IOCL"
    ],
-   "title": "Checking of Design Basis with regard to Earthquake forces, IOCL"
+   "title": "Checking of Design Basis with regard to Earthquake forces, IOCL, New Delhi"
   },
   {
-   "text": "Investigations of Distressed Govt. of Text Books Press, , 2002.",
+   "text": "Investigations of Distressed Govt. of India Text Books Press, Chandigarh, 2002.",
    "year": "2002",
-   "title": "Investigations of Distressed Govt. of Text Books Press"
+   "title": "Investigations of Distressed Govt. of India Text Books Press, Chandigarh"
   },
   {
    "text": "Structural Analysis, Design and Construction of SRINIVASAM Multi-storeyed Amenities Centre at Tirupati (Sponsor : T.T. Devasthanams, Tirupati), 2001.",
@@ -1074,9 +1082,9 @@ window.PROJECTS = {
    "title": "Vibration Monitoring of Gas Compressor Foundations at OIL, Duliajan"
   },
   {
-   "text": "Block Vibration Tests at Panipat (Sponsor: Soil Engineering Consultants, ), 2000.",
+   "text": "Block Vibration Tests at Panipat (Sponsor: Soil Engineering Consultants, New Delhi), 2000.",
    "year": "2000",
-   "sponsor": "Soil Engineering Consultants",
+   "sponsor": "Soil Engineering Consultants, New Delhi",
    "title": "Block Vibration Tests at Panipat"
   },
   {

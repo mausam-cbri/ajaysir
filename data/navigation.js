@@ -34,11 +34,11 @@ window.NAV = [
    {id:"conferences", label:"Conferences, Symposiums and Expert Lectures", kind:"cards", slides:[78,80,81,82,83]}]},
  {id:"output", label:"Research Output: Publications and Knowledge", short:"Publications", subs:[
    {id:"international", label:"International Journal Papers", kind:"pubs", key:"international", count:"60+", countNote:"papers in international journals (+4 accepted / in press, +18 under review)"},
-   {id:"conference", label:"Conference and Symposium Papers", kind:"pubs", key:"conference", count:"108+", countNote:"conference & symposium papers"},
+   {id:"conference", label:"Conference and Symposium Papers", kind:"pubs", key:"conference", count:"111+", countNote:"conference & symposium papers"},
    {id:"national", label:"National Journal Papers", kind:"pubs", key:"national", count:"20+", countNote:"national journal papers"},
    {id:"books", label:"Books and Editions", kind:"pubs", key:"books", count:"23+", countNote:"books & editions"},
    {id:"chapters", label:"Book Chapters", kind:"pubs", key:"chapters", count:"20+", countNote:"book chapters"},
-   {id:"technical", label:"Technical Documents", kind:"pubs", key:"technical", count:"7+", countNote:"technical documents"},
+   {id:"technical", label:"Technical Documents", kind:"pubs", key:"technical", count:"10+", countNote:"technical documents"},
    {id:"tools", label:"Design Tools and Brochures", kind:"pubs", key:"tools", count:"5+", countNote:"design tools / brochures"},
    {id:"documentary", label:"Documentaries", kind:"pubs", key:"documentary", count:"5+", countNote:"documentaries"}]},
  {id:"projects", label:"Projects", short:"Projects", subs:[

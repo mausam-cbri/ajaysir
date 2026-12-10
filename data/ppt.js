@@ -26,10 +26,10 @@ window.PPT_SLIDES = {
       "CSIR-Central Building Research Institute, Roorkee, India"
      ]
     },
-    {
-     "type": "p",
-     "x": "Research Portfolio: Key Contributions in Structural & Earthquake Engineering, Advanced Construction and Disaster Resilience"
-    }
+    // {
+    //  "type": "p",
+    //  "x": "Research Portfolio: Key Contributions in Structural & Earthquake Engineering, Advanced Construction and Disaster Resilience"
+    // }
    ]
   ],
   "imgs": [
@@ -106,6 +106,48 @@ window.PPT_SLIDES = {
     {
      "type": "list",
      "items": [
+      "Disaster Risk & Geohazard Assessment",
+      "Land subsidence, landslide early warning and building vulnerability mapping"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Post-Disaster Reconstruction",
+      "Resilient schools, hospitals and housing; damage and needs assessment"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Heritage Structures & Conservation",
+      "Restoration, strengthening and rehabilitation of heritage buildings"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Affordable & Mass Housing",
+      "Prefabrication, construction mechanisation and rapid-deployment hospitals"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Climate-Resilient & Sustainable Construction",
+      "Region-specific technologies; agro-industrial waste-based materials"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Urban Infrastructure Robotics",
+      "Robotic sewer inspection, cleaning and trenchless rehabilitation"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
       "Capacity Building",
       "Training of engineers, masons and agencies; guidelines and dissemination"
      ]
@@ -117,60 +159,132 @@ window.PPT_SLIDES = {
      "x": "FLAGSHIP PROJECTS & PROGRAMMES"
     },
     {
-     "type": "stats",
+     "type": "olist",
+     "layout": "stack",
      "items": [
       {
-       "v": "3D Concrete Printing",
-       "d": "Rural Housing: MoRD"
+       "t": "Development and scientific validation of confined masonry construction",
+       "d": "From material characterisation and full-scale cyclic testing to design guidelines, BIS inputs and use in 40,000+ buildings across five states."
+      },
+      {
+       "t": "Post-earthquake reconstruction of schools, libraries and hospitals in Nepal",
+       "d": "70 schools, 2 libraries and 147 hospitals across 10 districts, with the Government of Nepal and MEA, Government of India."
+      },
+      {
+       "t": "Joshimath land subsidence: building damage assessment, vulnerability mapping and reconstruction support",
+       "d": "2,364 buildings assessed over about 2.8 km² in nine zones; spatial vulnerability maps for rehabilitation and planning."
+      },
+      {
+       "t": "CSIR Mission Mode Project on Fast, Durable and Energy-Efficient Mass Housing",
+       "d": "Nodal Officer (2018–2020): prefabricated systems, construction mechanisation and typified affordable-housing designs."
+      },
+      {
+       "t": "Development of COVID-19 makeshift hospitals",
+       "d": "Prefabricated, rapidly deployable hospitals with 1,000+ beds at ten locations; technology transferred to industry."
+      },
+      {
+       "t": "Establishment and development of 3D concrete printing facilities",
+       "d": "Laboratory-scale and large-scale 3DCP facilities; sustainable printable concrete using agro-industrial waste."
+      },
+      {
+       "t": "CSIR Fast Track Mission Mode Project on Safe and Sustainable Climate-Resilient Buildings for India",
+       "d": "Nodal Officer (2023–2025): region-specific technologies, demonstrated at Roorkee, Leh, Pilani and Jorhat."
+      },
+      {
+       "t": "Structural health monitoring of buildings, bridges and critical infrastructure",
+       "d": "Sensor-based monitoring of the New Parliament Building, New Kalwa Bridge and Pakyong Airport, Sikkim."
+      },
+      {
+       "t": "Development of robotic inspection and mechanised sewage-cleaning systems",
+       "d": "Remotely controlled robot for inspection, cleaning and trenchless GFRP retrofitting of 75–300 mm sewer pipes."
+      },
+      {
+       "t": "Disaster risk assessment and seismic vulnerability reduction",
+       "d": "Risk assessment of Himalayan towns, earthquake risk scenarios and retrofit of lifeline buildings."
+      },
+      {
+       "t": "Heritage conservation and structural rehabilitation",
+       "d": "Konark Temple, Rajghat, Shri Kedarnath Dham, Mahakaleshwar Temple Complex and Chittorgarh Fort."
       }
      ]
     },
-    {
-     "type": "p",
-     "x": "Building Technologies"
-    },
-    {
-     "type": "p",
-     "x": "Mass Housing: Construction Technology Park"
-    },
-    {
-     "type": "p",
-     "x": "Confined Masonry"
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "COVID-19 Hospitals",
-       "d": "Kalwa Bridge"
-      }
-     ]
-    },
-    {
-     "type": "chips",
-     "items": [
-      "Durability: Composites for RC Structures",
-      "Kedarnath / Badrinath Dham",
-      "EQ Risk Assessment",
-      "Nepal: Health & Education",
-      "Light House Project",
-      "Bond: Composite to Concrete",
-      "AI in Structural Engineering",
-      "Capacity Building"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Aligned with UN SDGs",
-      "Work directly advances SDG 7 (affordable & clean energy), SDG 11 (sustainable cities & communities), SDG 12 (responsible consumption & production) and SDG 13 (climate action)."
-     ]
-    }
+    // {
+    //  "type": "list",
+    //  "items": [
+    //   "Aligned with UN SDGs",
+    //   "Work directly advances SDG 7 (affordable & clean energy), SDG 11 (sustainable cities & communities), SDG 12 (responsible consumption & production) and SDG 13 (climate action)."
+    //  ]
+    // }
    ]
   ],
   "imgs": [
    {
-    "f": "s02_1.png"
+    "f": "s02_sdg01.jpg",
+    "sdg": "SDG 1: No Poverty"
+   },
+   {
+    "f": "s02_sdg02.jpg",
+    "sdg": "SDG 2: Zero Hunger"
+   },
+   {
+    "f": "s02_sdg03.jpg",
+    "sdg": "SDG 3: Good Health and Well-Being"
+   },
+   {
+    "f": "s02_sdg04.jpg",
+    "sdg": "SDG 4: Quality Education"
+   },
+   {
+    "f": "s02_sdg05.jpg",
+    "sdg": "SDG 5: Gender Equality"
+   },
+   {
+    "f": "s02_sdg06.jpg",
+    "sdg": "SDG 6: Clean Water and Sanitation"
+   },
+   {
+    "f": "s02_sdg07.jpg",
+    "sdg": "SDG 7: Affordable and Clean Energy"
+   },
+   {
+    "f": "s02_sdg08.jpg",
+    "sdg": "SDG 8: Decent Work and Economic Growth"
+   },
+   {
+    "f": "s02_sdg09.jpg",
+    "sdg": "SDG 9: Industry, Innovation and Infrastructure"
+   },
+   {
+    "f": "s02_sdg10.jpg",
+    "sdg": "SDG 10: Reduced Inequalities"
+   },
+   {
+    "f": "s02_sdg11.jpg",
+    "sdg": "SDG 11: Sustainable Cities and Communities"
+   },
+   {
+    "f": "s02_sdg12.jpg",
+    "sdg": "SDG 12: Responsible Consumption and Production"
+   },
+   {
+    "f": "s02_sdg13.jpg",
+    "sdg": "SDG 13: Climate Action"
+   },
+   {
+    "f": "s02_sdg14.jpg",
+    "sdg": "SDG 14: Life Below Water"
+   },
+   {
+    "f": "s02_sdg15.jpg",
+    "sdg": "SDG 15: Life on Land"
+   },
+   {
+    "f": "s02_sdg16.jpg",
+    "sdg": "SDG 16: Peace, Justice and Strong Institutions"
+   },
+   {
+    "f": "s02_sdg17.jpg",
+    "sdg": "SDG 17: Partnerships for the Goals"
    }
   ]
  },
@@ -291,25 +405,83 @@ window.PPT_SLIDES = {
       }
      ]
     },
+    // {
+    //  "type": "h",
+    //  "x": "PUBLISHING VENUES"
+    // },
     {
      "type": "h",
-     "x": "PUBLISHING VENUES"
+     "x": "KEY CONTRIBUTION"
     },
     {
-     "type": "list",
+     "type": "olist",
      "items": [
-      "KEY CONTRIBUTION",
-      "A sharply rising output curve: three-quarters of journal papers since 2020, led by 3DCP, precast / modular and disaster-risk research."
+      {
+       "t": "Advancement of earthquake-resistant housing",
+       "d": "Pioneered experimental and numerical investigations of confined masonry, translating research into design guidelines, codal inputs and implementation across more than 40,000 buildings."
+      },
+      {
+       "t": "National disaster-risk reduction",
+       "d": "Contributed to seismic vulnerability assessment, structural safety evaluation, post-earthquake damage assessment and rehabilitation strategies for vulnerable buildings and lifeline infrastructure."
+      },
+      {
+       "t": "International disaster reconstruction",
+       "d": "Led planning, design and construction monitoring of major post-earthquake reconstruction programmes in Nepal covering 70 schools, two libraries and 147 hospitals."
+      },
+      {
+       "t": "Affordable and rapid mass housing",
+       "d": "Led multidisciplinary R&D under CSIR’s Mission Mode Project on Fast, Durable and Energy-Efficient Mass Housing, advancing prefabrication, mechanisation and innovative structural systems."
+      },
+      {
+       "t": "Advanced construction technology",
+       "d": "Established dedicated research and demonstration infrastructure for 3D concrete printing, including laboratory-scale and large-scale facilities."
+      },
+      {
+       "t": "Sustainable construction materials",
+       "d": "Advanced the development of agro-industrial waste-based concrete and alkali-activated composites for 3D printing, prefabricated elements and volumetric construction."
+      },
+      {
+       "t": "Climate-resilient infrastructure",
+       "d": "Provided leadership to national research on climate-responsive building technologies, traditional construction systems and region-specific building solutions."
+      },
+      {
+       "t": "Emergency healthcare infrastructure",
+       "d": "Contributed to the development and deployment of prefabricated COVID-19 makeshift hospitals, providing more than 1,000 beds across ten locations."
+      },
+      {
+       "t": "Structural health monitoring",
+       "d": "Advanced sensor-based monitoring, vibration analysis and structural assessment methodologies for buildings, bridges and critical infrastructure."
+      },
+      {
+       "t": "Heritage conservation and structural rehabilitation",
+       "d": "Provided technical assessment, restoration, strengthening and design support for heritage and strategically important structures, including temples and public infrastructure."
+      },
+      {
+       "t": "Technology development and transfer",
+       "d": "Contributed to mechanical anchorage systems, lightweight cellular blocks, geometric measurement devices, brick-making machinery and prefabricated hospital technology."
+      },
+      {
+       "t": "Policy and standards influence",
+       "d": "Provided technical inputs to BIS code updation, earthquake-safety guidelines and disaster-risk reduction strategies."
+      },
+      {
+       "t": "Human-resource development",
+       "d": "Delivered extensive training and professional capacity-building programmes for engineers, masons, artisans and other construction-sector stakeholders."
+      },
+      {
+       "t": "Institutional and international partnerships",
+       "d": "Developed collaborative research and technology-development relationships with national agencies, industry and international institutions."
+      }
      ]
     },
-    {
-     "type": "list",
-     "items": [
-      "Elsevier: J. Building Engineering, Engineering Structures, Structures, Constr. & Building Materials, J. Cleaner Production",
-      "ASCE: J. Structural Engg., J. Materials in Civil Engg., Natural Hazards Review",
-      "fib/Wiley Structural Concrete; Springer; Nature Scientific Reports"
-     ]
-    }
+    // {
+    //  "type": "list",
+    //  "items": [
+    //   "Elsevier: J. Building Engineering, Engineering Structures, Structures, Constr. & Building Materials, J. Cleaner Production",
+    //   "ASCE: J. Structural Engg., J. Materials in Civil Engg., Natural Hazards Review",
+    //   "fib/Wiley Structural Concrete; Springer; Nature Scientific Reports"
+    //  ]
+    // }
    ]
   ],
   "imgs": []
@@ -812,6 +984,20 @@ window.PPT_SLIDES = {
       "Lifeline retrofit programme aligned with the Sendai Framework 2015",
       "Long- and short-term seismic risk-reduction strategies for India"
      ]
+    },
+    {
+     "type": "h",
+     "x": "PROGRAMME COORDINATION"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Coordinator, 75 short-term courses on Seismic Analysis, Design and Retrofitting of Buildings",
+      "Coordinator, brainstorming sessions and industry meets for research under the 12th Five-Year Plan and Mission Mode Projects",
+      "Coordinator, DST-SERC expert-group meetings for project evaluation and monitoring",
+      "Coordinator, DST IC-IMPACT expert-group meetings",
+      "Organising Secretary, 4th International Symposium on One Health One World"
+     ]
     }
    ],
    [
@@ -839,7 +1025,11 @@ window.PPT_SLIDES = {
       "Nodal Officer: CSIR Mission Mode Project on mass housing; Fast-Track Mission on climate-resilient buildings",
       "Co-Nodal Officer, CSIR 12th Five-Year Plan network project",
       "Mentor, CSIR Mission Mode Project ‘Smart Village’",
-      "Established NEETF and lab- & large-scale 3DCP facilities"
+      "Established NEETF and lab- & large-scale 3DCP facilities",
+      "Project Coordinator, CSIR Mission Mode Project on Mass Housing",
+      "Scientist-in-Charge, Building Dynamics Laboratory",
+      "Coordinator, Advanced Pseudo-Dynamic Test Facility for full-scale testing of buildings up to four storeys",
+      "Institute Structural Engineer for structural design at CSIR-CBRI, CSIR-IIP Dehradun and CSIR-CSIO Chandigarh"
      ]
     }
    ],
@@ -867,6 +1057,24 @@ window.PPT_SLIDES = {
       "More from Less for More",
       "More performance, from less cost, for more people.",
       "Every programme is measured against six tenets: safety, functionality, sustainability, aesthetics, speed and economy, with direct impact on the national economy and social transformation."
+     ]
+    },
+    {
+     "type": "h",
+     "x": "INSTITUTIONAL GOVERNANCE & COMMITTEES"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Chairman, Vendor Registration Committee",
+      "Chairman, Peer Review Committee",
+      "Chairman, House Allotment Committee",
+      "Chairman, Works Committee",
+      "Chairman, Scientific Investigation Board",
+      "Chairman, Website Development Committee",
+      "Member, Civil Construction and Maintenance Activities",
+      "Member, AcSIR Evaluation Committee",
+      "Member, departmental administrative committees"
      ]
     }
    ]
@@ -1266,20 +1474,28 @@ window.PPT_SLIDES = {
   "cols": [
    [
     {
-     "type": "h",
-     "x": "EARTHQUAKE AND STRUCTURAL TESTING"
+      "type": "h",
+      "x": "1. EARTHQUAKE & FULL-SCALE STRUCTURAL TESTING"
     },
     {
-     "type": "h",
-     "x": "3D CONCRETE PRINTING"
+      "type": "h",
+      "x": "2. STRUCTURAL DYNAMICS & HEALTH MONITORING"
+    },
+    {
+      "type": "h",
+      "x": "3. 3D CONCRETE PRINTING & CONSTRUCTION AUTOMATION"
+    },
+    {
+      "type": "h",
+      "x": "4. CLIMATE-RESILIENT BUILDING TECHNOLOGIES"
     }
-   ],
+  ],
    [
     {
      "type": "list",
      "items": [
       "KEY CONTRIBUTION",
-      "An integrated testing ecosystem from material samples to full-scale buildings, spanning seismic, multiaxial, dynamic and digital-construction research."
+      "An integrated research and validation ecosystem combining full-scale structural testing, earthquake engineering, structural health monitoring and advanced construction technologies. The facilities support experimental evaluation, technology development, prototype validation and field demonstration of safer, more sustainable and climate-resilient buildings."
      ]
     }
    ]
@@ -1436,7 +1652,12 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s21_3.jpg",
+    "cap": "Full-scale confined masonry building under test"
+   }
+  ]
  },
  "18": {
   "n": 18,
@@ -1501,48 +1722,63 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "SOCIETAL"
   ],
-  "cols": [
-   [
+  
+"cols": [
+  [
     {
-     "type": "p",
-     "x": "Retrofitted masonry prisms and wallets"
+      "type": "h",
+      "x": "EXPERIMENTAL PROGRAMME"
     },
     {
-     "type": "p",
-     "x": "Compressive stress–strain (prisms)"
-    }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Shear stress–strain (wallets)"
-    }
-   ],
-   [
-    {
-     "type": "h",
-     "x": "RETROFIT MATERIALS EVALUATED"
+      "type": "p",
+      "x": "Laboratory evaluation of retrofitted masonry prisms and wallets to examine the effectiveness of different strengthening techniques."
     },
     {
-     "type": "list",
-     "items": [
-      "WWM welded wire mesh",
-      "CM chicken mesh",
-      "PBM polypropylene band mesh",
-      "NM nylon mesh",
-      "IGM industrial geo-grid mesh",
-      "PCBM plastic cement bag mesh"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Systematic comparison of six low-cost mesh retrofits against unreinforced masonry; plastic cement bag mesh (PCBM), a reused waste material, emerged as an effective retrofit option."
-     ]
+      "type": "p",
+      "x": "Compressive stress–strain behaviour of masonry prisms was evaluated to understand their structural response."
     }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "STRUCTURAL RESPONSE & PERFORMANCE"
+    },
+    {
+      "type": "p",
+      "x": "Shear stress–strain behaviour of masonry wallets was examined to assess the response of strengthened masonry systems."
+    },
+    {
+      "type": "p",
+      "x": "Comparative evaluation of the behaviour of different mesh-based strengthening techniques."
+    }
+  ],
+  [
+    {
+      "type": "h",
+      "x": "RETROFIT MATERIALS EVALUATED"
+    },
+    {
+      "type": "list",
+      "items": [
+        "WWM – Welded wire mesh",
+        "CM – Chicken mesh",
+        "PBM – Polypropylene band mesh",
+        "NM – Nylon mesh",
+        "IGM – Industrial geo-grid mesh",
+        "PCBM – Plastic cement bag mesh"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Systematic comparison of six low-cost mesh retrofits against unreinforced masonry. Plastic cement bag mesh (PCBM), a reused waste material, emerged as an effective retrofit option."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s19_1.jpg"
@@ -1772,10 +2008,10 @@ window.PPT_SLIDES = {
   ],
   "cols": [
    [
-    {
-     "type": "p",
-     "x": "Two-storey precast building under test"
-    },
+    // {
+    //  "type": "p",
+    //  "x": "Two-storey precast building under test"
+    // },
     {
      "type": "list",
      "items": [
@@ -2009,49 +2245,87 @@ window.PPT_SLIDES = {
    "NUMERICAL",
    "TECHNOLOGICAL"
   ],
-  "cols": [
-   [
+
+"cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "460 kN",
-       "d": "lateral load capacity of the full-scale PPVC building"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "460 kN",
+          "d": "lateral load capacity of the full-scale PPVC building"
+        }
+      ]
     },
     {
-     "type": "h",
-     "x": "NOVEL FEATURES OF PPVC MODULE"
+      "type": "h",
+      "x": "NOVEL FEATURES OF PPVC MODULE"
     },
     {
-     "type": "list",
-     "items": [
-      "Reduced construction time",
-      "Enhanced quality control",
-      "Minimised labour costs"
-     ]
+      "type": "list",
+      "items": [
+        "Reduced construction time",
+        "Enhanced quality control",
+        "Minimised labour costs"
+      ]
     },
     {
-     "type": "h",
-     "x": "OBSERVED BEHAVIOUR"
+      "type": "h",
+      "x": "FULL-SCALE EXPERIMENTAL EVALUATION"
     },
     {
-     "type": "list",
-     "items": [
-      "Out-of-plane walls show cracks",
-      "Inter-module joint and concrete grout failure",
-      "Lateral load capacity of 460 kN"
-     ]
+      "type": "p",
+      "x": "A full-scale PPVC building was subjected to lateral loading to evaluate its structural performance and load-resisting capacity."
+    },
+    {
+      "type": "h",
+      "x": "OBSERVED STRUCTURAL BEHAVIOUR"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Out-of-plane wall cracking",
+        "Inter-module joint opening and concrete grout failure",
+        "Lateral load capacity of 460 kN"
+      ]
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Full-scale PPVC test set-up"
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "FULL-SCALE PPVC TEST SET-UP"
+    },
+    {
+      "type": "p",
+      "x": "Experimental arrangement of the full-scale PPVC building, including the lateral loading system, actuator and reaction wall."
+    },
+    {
+      "type": "h",
+      "x": "PPVC MODULE CONFIGURATION"
+    },
+    {
+      "type": "p",
+      "x": "Structural representation of the prefabricated modules, their assembly and inter-module connection details, including grout holes and tie-bar connections."
+    },
+    {
+      "type": "h",
+      "x": "NUMERICAL MODELLING & STRUCTURAL RESPONSE"
+    },
+    {
+      "type": "p",
+      "x": "Numerical representation of the PPVC building system and analytical presentation of its lateral load–displacement response."
+    },
+    {
+      "type": "h",
+      "x": "KEY RESEARCH CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Experimental evaluation of the full-scale PPVC building established its lateral load capacity and highlighted the importance of inter-module connections and joint performance in the structural behaviour of volumetric construction."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s26_1.jpg"
@@ -2199,7 +2473,7 @@ window.PPT_SLIDES = {
     },
     {
      "type": "p",
-     "x": "SOLUTION  Self-centring, buildable Fe-SMA joints — structures that recover, not just survive"
+     "x": "SOLUTION : Self-centring, buildable Fe-SMA joints — structures that recover, not just survive"
     }
    ],
    [
@@ -2297,59 +2571,87 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "h",
-     "x": "LAB-SCALE 3D CONCRETE PRINTER"
+      "type": "h",
+      "x": "3D CONCRETE PRINTING CAPABILITIES"
     },
     {
-     "type": "h",
-     "x": "LARGE-SCALE ON-SITE 3D CONCRETE PRINTING"
+      "type": "list",
+      "items": [
+        "Lab-scale 3D concrete printer for material and mix development",
+        "Large-scale on-site 3D concrete printing",
+        "Scale-up from laboratory trials to full-size building components and houses"
+      ]
     },
     {
-     "type": "h",
-     "x": "SCALE-UP"
+      "type": "stats",
+      "items": [
+        {
+          "v": "±0.5 mm",
+          "d": "printing precision"
+        },
+        {
+          "v": "10–100",
+          "d": "mm/s print speed"
+        },
+        {
+          "v": "10–50 mm",
+          "d": "interchangeable nozzle sizes"
+        }
+      ]
     },
     {
-     "type": "list",
-     "items": [
-      "Printing of full-size building components and houses",
-      "Platform behind India’s first 3D-printed rural house and the PMAY-G pilot"
-     ]
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "±0.5 mm",
-       "d": "precision"
-      },
-      {
-       "v": "10–100",
-       "d": "mm/s print speed"
-      },
-      {
-       "v": "10–50 mm",
-       "d": "interchangeable nozzles"
-      }
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Installed lab-scale and large-scale 3DCP facilities at CSIR-CBRI: from mix calibration to on-site printing of full-size houses."
-     ]
+      "type": "p",
+      "x": "Established lab-scale and large-scale 3D concrete printing facilities at CSIR-CBRI, enabling research from concrete mix calibration to the on-site printing of full-size building components and houses."
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "3DCP laboratory"
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "LAB-SCALE 3D PRINTING"
+    },
+    {
+      "type": "p",
+      "x": "Laboratory-scale printing facilities support the development and evaluation of printable concrete mixes, printing parameters and construction components."
+    },
+    {
+      "type": "h",
+      "x": "LARGE-SCALE & ON-SITE PRINTING"
+    },
+    {
+      "type": "p",
+      "x": "Large-scale printing capability enables the fabrication of full-size building components and the demonstration of 3D concrete printing in actual construction settings."
+    },
+    {
+      "type": "h",
+      "x": "TECHNOLOGY SCALE-UP & DEMONSTRATION"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Translation of laboratory research into large-scale printing applications",
+        "Printing of full-size building components and houses",
+        "Platform supporting India's first 3D-printed rural house and the PMAY-G pilot"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "RESEARCH SIGNIFICANCE"
+    },
+    {
+      "type": "p",
+      "x": "An integrated experimental platform advancing automated construction, innovative building technologies and the application of 3D concrete printing for housing."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s30_1.jpg",
@@ -2679,7 +2981,12 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s30_8.jpg",
+    "cap": "3D-printed hollow interlocking blocks"
+   }
+  ]
  },
  "34": {
   "n": 34,
@@ -3051,71 +3358,56 @@ window.PPT_SLIDES = {
    "SOCIETAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+  
+"cols": [
+  [
+    // {
+    //   "type": "h",
+    //   "x": "FROM TECHNOLOGY DEMONSTRATION TO FIELD DEPLOYMENT"
+    // },
     {
-     "type": "h",
-     "x": "DEMONSTRATE  →  VALIDATE  →  TRANSFER"
+      "type": "h",
+      "x": "TECHNOLOGY DEMONSTRATION"
     },
     {
-     "type": "list",
-     "items": [
-      "Technology demonstration",
-      "3D concrete printing demonstrated for rural housing applications"
-     ]
+      "type": "p",
+      "x": "Demonstration of 3D concrete printing technology for rural housing applications, showcasing its potential for automated construction."
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "1",
-       "d": "2"
-      }
-     ]
+      "type": "h",
+      "x": "LIVE ROBOTIC PRINTING"
     },
     {
-     "type": "list",
-     "items": [
-      "Live demonstration",
-      "Stakeholders witnessed robotic printing and 3D-printed housing components"
-     ]
+      "type": "p",
+      "x": "Live demonstration of robotic printing operations, allowing stakeholders to witness the production of 3D-printed housing components."
     },
     {
-     "type": "list",
-     "items": [
-      "Prototype validation",
-      "Printed building elements and construction quality demonstrated at field level"
-     ]
+      "type": "h",
+      "x": "PROTOTYPE VALIDATION"
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "3",
-       "d": "4"
-      }
-     ]
+      "type": "p",
+      "x": "Field-level demonstration of printed building elements and assessment of construction quality."
     },
     {
-     "type": "list",
-     "items": [
-      "Stakeholder engagement",
-      "Interaction with government agencies, experts and implementation stakeholders"
-     ]
+      "type": "h",
+      "x": "STAKEHOLDER ENGAGEMENT"
     },
     {
-     "type": "list",
-     "items": [
-      "Technology transfer",
-      "A pathway from advanced construction technology to field adoption"
-     ]
+      "type": "p",
+      "x": "Interaction with government agencies, technical experts and implementation stakeholders to promote awareness and practical applications."
     },
     {
-     "type": "p",
-     "x": "5"
+      "type": "h",
+      "x": "TECHNOLOGY TRANSFER & ADOPTION"
+    },
+    {
+      "type": "p",
+      "x": "Creating a pathway for translating advanced 3D concrete printing technology into practical rural housing and construction applications."
     }
-   ]
-  ],
+  ]
+]
+,
   "imgs": [
    {
     "f": "s37_1.jpg",
@@ -3311,7 +3603,12 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s41_2.jpg",
+    "cap": "Emerging construction technology: precast building"
+   }
+  ]
  },
  "40": {
   "n": 40,
@@ -3373,72 +3670,104 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "h",
-     "x": "FUNCTIONALITY TESTS"
+      "type": "h",
+      "x": "FUNCTIONALITY & PERFORMANCE TESTING"
     },
     {
-     "type": "p",
-     "x": "Axial loads · seismic loads · fire resistance · water tightness · thermal conductivity · durability · comfort"
+      "type": "p",
+      "x": "Systematic evaluation of emerging construction technologies to assess their structural performance, functional suitability, durability and building performance."
+    },
+    {
+      "type": "h",
+      "x": "STRUCTURAL & SAFETY TESTS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Axial load testing",
+        "Seismic load performance",
+        "Fire resistance evaluation",
+        "Water-tightness testing"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "BUILDING PERFORMANCE ASSESSMENT"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Thermal conductivity",
+        "Durability assessment",
+        "Occupant comfort",
+        "Functional suitability of construction systems"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "EVALUATION OBJECTIVE"
+    },
+    {
+      "type": "p",
+      "x": "Comparative assessment of innovative building systems and construction components to understand their performance and suitability for practical building applications."
     }
-   ],
-   [
-    {
-     "type": "h",
-     "x": "WATER-TIGHTNESS TEST"
-    },
-    {
-     "type": "h",
-     "x": "DEMONSTRATED TECHNOLOGIES"
-    },
-    {
-     "type": "p",
-     "x": "3-S precast building system · CSIR-CBRI hybrid precast building · light gauge steel · dry construction · zero net energy building · EPS building · MS box-section steel buildings"
-    },
-    {
-     "type": "h",
-     "x": "HOUSING TECHNOLOGIES"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Precast components: RC plank/joist, waffle units, blocks, slabs",
-      "Confined masonry; dry construction",
-      "Light gauge steel; bamboo housing",
-      "3D volumetric modular RC construction",
-      "Headed bars, couplers, jointing techniques",
-      "Automation: mini climbing crane, plastering machine, hollow-core components",
-      "Precast monolithic construction",
-      "Building physics, solar-geothermal hybrids for net-zero buildings",
-      "Region-specific typologies; capacity building"
-     ]
-    },
-    {
-     "type": "p",
-     "x": "After 15 days"
-    },
-    {
-     "type": "p",
-     "x": "After 26 days"
-    },
-    {
-     "type": "h",
-     "x": "ONGOING R&D"
-    },
-    {
-     "type": "list",
-     "items": [
-      "3D concrete printing",
-      "3D volumetric modular RC construction",
-      "Eco-friendly building components",
-      "Net-zero energy buildings",
-      "Couplers and jointing systems"
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "DEMONSTRATED CONSTRUCTION TECHNOLOGIES"
+    },
+    {
+      "type": "list",
+      "items": [
+        "3-S precast building system",
+        "CSIR-CBRI hybrid precast building",
+        "Light gauge steel construction",
+        "Dry construction systems",
+        "Zero net energy buildings",
+        "EPS buildings",
+        "MS box-section steel buildings"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "HOUSING SYSTEMS & COMPONENTS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Precast components: RC plank/joist, waffle units, blocks and slabs",
+        "Confined masonry and dry construction",
+        "Light gauge steel and bamboo housing",
+        "3D volumetric modular RC construction",
+        "Headed bars, couplers and jointing techniques",
+        "Automation: mini climbing crane and plastering machine",
+        "Precast monolithic construction",
+        "Building physics and solar-geothermal hybrids for net-zero buildings",
+        "Region-specific typologies and capacity building"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "ONGOING RESEARCH & DEVELOPMENT"
+    },
+    {
+      "type": "list",
+      "items": [
+        "3D concrete printing",
+        "3D volumetric modular RC construction",
+        "Eco-friendly building components",
+        "Net-zero energy buildings",
+        "Couplers and jointing systems"
+      ]
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s41_1.jpg",
@@ -3831,61 +4160,109 @@ window.PPT_SLIDES = {
    "SOCIETAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+
+"cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "4",
-       "d": "districts"
-      },
-      {
-       "v": "40",
-       "d": "lifeline structures"
-      },
-      {
-       "v": "5 + 5",
-       "d": "schools + hospitals per district"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "4",
+          "d": "districts covered"
+        },
+        {
+          "v": "40",
+          "d": "lifeline structures assessed"
+        },
+        {
+          "v": "5 + 5",
+          "d": "schools and hospitals per district"
+        }
+      ]
     },
     {
-     "type": "h",
-     "x": "SCOPE"
+      "type": "h",
+      "x": "GEOGRAPHICAL SCOPE"
     },
     {
-     "type": "list",
-     "items": [
-      "Kangra, Kinnaur, Sirmaur and Hamirpur districts",
-      "Vulnerability assessment, numerical modelling and rehabilitation of schools and hospitals"
-     ]
+      "type": "list",
+      "items": [
+        "Kangra district",
+        "Kinnaur district",
+        "Sirmaur district",
+        "Hamirpur district"
+      ]
     },
     {
-     "type": "p",
-     "x": "Earthquake hazard map, HP"
+      "type": "h",
+      "x": "ASSESSMENT COVERAGE"
     },
     {
-     "type": "p",
-     "x": "District map of Kangra: hospitals (red) and schools (blue)"
+      "type": "p",
+      "x": "Vulnerability assessment, numerical modelling and rehabilitation planning for schools and hospitals."
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "3D analytical model"
-    }
-   ],
-   [
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "District-wide assessment of 40 lifeline schools and hospitals to prioritise retrofitting of critical facilities."
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "EARTHQUAKE HAZARD ASSESSMENT"
+    },
+    {
+      "type": "p",
+      "x": "Earthquake hazard mapping of Himachal Pradesh to provide a regional context for assessing the vulnerability of critical lifeline infrastructure."
+    },
+    {
+      "type": "h",
+      "x": "3D ANALYTICAL MODELLING"
+    },
+    {
+      "type": "p",
+      "x": "Three-dimensional analytical models of selected buildings to support the structural vulnerability assessment of schools and hospitals."
+    },
+    {
+      "type": "h",
+      "x": "DISTRICT-LEVEL MAPPING"
+    },
+    {
+      "type": "p",
+      "x": "Spatial representation of critical facilities, including the mapping of hospitals and schools in Kangra district."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Hospitals represented in red",
+        "Schools represented in blue"
+      ]
+    }
+  ],
+  [
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "District-wide assessment of 40 lifeline schools and hospitals across four districts to identify vulnerable critical facilities and support retrofitting priorities."
+    },
+    {
+      "type": "h",
+      "x": "REHABILITATION & RETROFITTING"
+    },
+    {
+      "type": "p",
+      "x": "Assessment findings provide a basis for prioritising rehabilitation and strengthening interventions for essential public infrastructure."
+    },
+    {
+      "type": "h",
+      "x": "SOCIAL SIGNIFICANCE"
+    },
+    {
+      "type": "p",
+      "x": "Strengthening the resilience of essential educational and healthcare facilities against earthquake risk, helping support continuity of critical community services."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s46_1.jpg",
@@ -3916,57 +4293,75 @@ window.PPT_SLIDES = {
    "SOCIETAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "p",
-     "x": "Safety assessment of buildings in Joshimath town"
+      "type": "h",
+      "x": "BUILDING SAFETY ASSESSMENT"
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "1",
-       "d": "2"
-      }
-     ]
+      "type": "p",
+      "x": "Safety assessment of buildings across Joshimath town to identify structurally vulnerable buildings in the active land subsidence zone."
     },
     {
-     "type": "p",
-     "x": "Permanent and intermediate township for affected people"
+      "type": "h",
+      "x": "STRUCTURAL DAMAGE & MONITORING"
     },
     {
-     "type": "p",
-     "x": "Reconstruction of buildings"
+      "type": "p",
+      "x": "Documentation of building distress, visible cracks and structural deformation to support safety assessment and monitoring."
     },
     {
-     "type": "p",
-     "x": "3"
+      "type": "stats",
+      "items": [
+        {
+          "v": "15°",
+          "d": "tilt recorded in an affected building"
+        }
+      ]
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "15°",
-       "d": "tilt recorded in an affected building"
-      }
-     ]
-    },
-    {
-     "type": "p",
-     "x": "Building tilted by 15°"
+      "type": "p",
+      "x": "A documented case of significant building tilt illustrating the severity of structural distress in the affected area."
     }
-   ],
-   [
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Rapid, ward-wise safety tagging of buildings in an active subsidence zone, feeding directly into relocation, township planning and reconstruction."
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "RELOCATION & TOWNSHIP PLANNING"
+    },
+    {
+      "type": "p",
+      "x": "Planning of permanent and intermediate townships for people affected by land subsidence, supporting safer rehabilitation and resettlement."
+    },
+    {
+      "type": "h",
+      "x": "RECONSTRUCTION & REHABILITATION"
+    },
+    {
+      "type": "p",
+      "x": "Reconstruction of buildings as part of the broader recovery and rehabilitation response for the affected region."
+    },
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Rapid, ward-wise safety tagging of buildings in an active subsidence zone, providing inputs for relocation, township planning and reconstruction."
+    },
+    {
+      "type": "h",
+      "x": "RESEARCH & SOCIETAL IMPACT"
+    },
+    {
+      "type": "p",
+      "x": "Connecting building-level safety assessment with community rehabilitation and recovery planning in a disaster-affected Himalayan town."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s47_1.jpg"
@@ -4260,52 +4655,86 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "h",
-     "x": "CAUSES OF DISTRESS"
+      "type": "h",
+      "x": "CAUSES OF DISTRESS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Muck-fill and debris deposited over the transfer structure",
+        "Slope instability in the desilting basin area",
+        "Inadequate drainage around the structure",
+        "Excessive loading during flash-flood conditions",
+        "Weak underlying sub-strata"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "STRUCTURAL CONCERN"
+    },
+    {
+      "type": "p",
+      "x": "The combined effects of additional overburden, weak foundation strata, drainage deficiencies and flood-related loading required a systematic assessment of the transfer structure."
     }
-   ],
-   [
-    {
-     "type": "h",
-     "x": "STRESS ANALYSIS"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Present loading",
-      "Removal of overburden in stages"
-     ]
-    },
-    {
-     "type": "h",
-     "x": "RETROFIT STRATEGIES"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Removal of overburden",
-      "Sub-strata improvement",
-      "Structural retrofit of raft"
-     ]
-    }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Structural retrofit of raft (74 m long transfer structure)"
-    },
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Diagnosis-led retrofit of a hydropower transfer structure: root-cause analysis, staged unloading and raft strengthening."
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "STRESS ANALYSIS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Assessment under present loading conditions",
+        "Evaluation of stress redistribution during staged removal of overburden",
+        "Analysis of structural response during the unloading process"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "RETROFIT STRATEGIES"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Removal of excess overburden",
+        "Improvement of underlying sub-strata",
+        "Structural strengthening and retrofit of the raft"
+      ]
+    }
+  ],
+  [
+    {
+      "type": "h",
+      "x": "STRUCTURAL INTERVENTION"
+    },
+    {
+      "type": "p",
+      "x": "Structural retrofit of the 74 m long transfer structure through raft strengthening."
+    },
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Diagnosis-led retrofit of a hydropower transfer structure, integrating root-cause analysis, staged unloading and raft strengthening to address the identified structural concerns."
+    },
+    {
+      "type": "h",
+      "x": "ENGINEERING OUTCOME"
+    },
+    {
+      "type": "p",
+      "x": "A systematic rehabilitation approach linking geotechnical assessment, structural stress analysis and targeted retrofit interventions."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s52_1.jpg",
@@ -4505,7 +4934,12 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s53_2.jpg",
+    "cap": "Meeting at the Ministry of Civil Aviation, New Delhi"
+   }
+  ]
  },
  "55": {
   "n": 55,
@@ -4546,93 +4980,93 @@ window.PPT_SLIDES = {
    "NATIONAL",
    "INTERNATIONAL"
   ],
-  "cols": [
-   [
+
+"cols": [
+  [
     {
-     "type": "h",
-     "x": "STRUCTURES COVERED"
+      "type": "h",
+      "x": "HERITAGE STRUCTURES COVERED"
     },
     {
-     "type": "p",
-     "x": "Secretariat Building"
+      "type": "list",
+      "items": [
+        "Secretariat Building",
+        "High Court",
+        "Vidhan Bhawan (Assembly)",
+        "Tower of Shadows",
+        "Geometric Hill",
+        "Open Hand Monument",
+        "Martyrs Memorial"
+      ]
     },
     {
-     "type": "p",
-     "x": "High Court"
+      "type": "h",
+      "x": "CONSERVATION OBJECTIVE"
     },
     {
-     "type": "p",
-     "x": "Tower of Shadows"
-    },
-    {
-     "type": "p",
-     "x": "Geometric Hill"
-    },
-    {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Science-led conservation of a Grade-I heritage ensemble: seismic safety and long-term durability while preserving the original exposed-concrete character."
-     ]
+      "type": "p",
+      "x": "Preservation of the architectural character, exposed-concrete surfaces and long-term structural durability of the Capitol Complex."
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Vidhan Bhawan (Assembly)"
-    },
-    {
-     "type": "p",
-     "x": "Open Hand Monument"
-    },
-    {
-     "type": "p",
-     "x": "Martyrs Memorial"
-    }
-   ],
-   [
-    {
-     "type": "list",
-     "items": [
-      "UNESCO WORLD HERITAGE SITE",
-      "Capitol Complex inscribed in July 2016 as part of “The Architectural Work of Le Corbusier”, a transnational serial property of 17 sites in 7 countries."
-     ]
-    },
-    {
-     "type": "p",
-     "x": "1"
-    },
-    {
-     "type": "p",
-     "x": "2"
-    },
-    {
-     "type": "p",
-     "x": "3"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Condition assessment",
-      "Visual survey, NDT, cores, chemistry, mycology"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Retrofit strategy",
-      "Seismic evaluation, FRC jacketing / CFRP, sealer selection"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Implementation",
-      "LiDAR documentation, steam-wash cleaning, repair & protection"
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "UNESCO WORLD HERITAGE SIGNIFICANCE"
+    },
+    {
+      "type": "p",
+      "x": "The Capitol Complex was inscribed in July 2016 as part of “The Architectural Work of Le Corbusier”, a transnational serial property comprising 17 sites in 7 countries."
+    },
+    {
+      "type": "h",
+      "x": "CONDITION ASSESSMENT"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Detailed visual inspection and condition survey",
+        "Non-destructive testing (NDT)",
+        "Concrete core sampling and material investigations",
+        "Chemical analysis and mycological assessment"
+      ]
+    }
+  ],
+  [
+    {
+      "type": "h",
+      "x": "RETROFIT & CONSERVATION STRATEGY"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Seismic evaluation of heritage structures",
+        "FRC jacketing and CFRP strengthening strategies",
+        "Selection of suitable concrete sealers"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "IMPLEMENTATION & DOCUMENTATION"
+    },
+    {
+      "type": "list",
+      "items": [
+        "LiDAR-based documentation",
+        "Steam-wash cleaning of exposed-concrete surfaces",
+        "Structural repair and surface protection"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Science-led conservation of a Grade-I heritage ensemble, integrating condition assessment, seismic safety, material conservation and long-term durability while preserving its original architectural character."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s56_1.jpg",
@@ -4670,99 +5104,145 @@ window.PPT_SLIDES = {
    "EXPERIMENTAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "254 m",
-       "d": "long, 24 m wide, 42 m high: basement + 8 storeys, six blocks"
-      }
-     ]
-    },
-    {
-     "type": "table",
-     "rows": [
-      [
-       "Test",
-       "Finding",
-       "Inference"
-      ],
-      [
-       "Rebound hammer",
-       "25–45 MPa (surface hardness)",
-       "Fair to good concrete"
-      ],
-      [
-       "Ultrasonic pulse velocity",
-       "‘Medium’ to ‘Good’ grading",
-       "~90% homogeneous concrete"
-      ],
-      [
-       "Core compressive strength",
-       "37–42 MPa; density 2100–2400 kg/m³",
-       "Dense, ~M40 concrete"
-      ],
-      [
-       "Carbonation depth",
-       "2–3 mm",
-       "Shallow carbonation front"
-      ],
-      [
-       "Rebar locator / cover",
-       "Cover 38–84 mm; 10 mm ties @ 115–130 mm",
-       "Adequate cover"
-      ],
-      [
-       "Half-cell potential",
-       "−150 to −180 mV",
-       "95% probability corrosion not active"
+      "type": "stats",
+      "items": [
+        {
+          "v": "254 m",
+          "d": "building length; 24 m wide and 42 m high"
+        }
       ]
-     ]
     },
     {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "In-situ concrete of 1952 found sound (37–42 MPa, no active corrosion); distress stems from weathering, seepage and bio-growth, so the case is for repair and seismic upgrade, not replacement."
-     ]
-    }
-   ],
-   [
+      "type": "h",
+      "x": "BUILDING PROFILE"
+    },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "520",
-       "d": "rebound hammer test locations"
-      }
-     ]
-    }
-   ],
-   [
+      "type": "p",
+      "x": "Basement + 8 storeys across six blocks; constructed in 1952."
+    },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "230",
-       "d": "ultrasonic pulse velocity locations"
-      }
-     ]
-    }
-   ],
-   [
+      "type": "h",
+      "x": "IN-SITU TEST RESULTS"
+    },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "52",
-       "d": "concrete cores; 52 half-cell readings"
-      }
-     ]
+      "type": "table",
+      "rows": [
+        [
+          "Test",
+          "Finding",
+          "Inference"
+        ],
+        [
+          "Rebound hammer",
+          "25–45 MPa (surface hardness)",
+          "Fair to good concrete"
+        ],
+        [
+          "Ultrasonic pulse velocity",
+          "‘Medium’ to ‘Good’ grading",
+          "~90% homogeneous concrete"
+        ],
+        [
+          "Core compressive strength",
+          "37–42 MPa; density 2100–2400 kg/m³",
+          "Dense, ~M40 concrete"
+        ],
+        [
+          "Carbonation depth",
+          "2–3 mm",
+          "Shallow carbonation front"
+        ],
+        [
+          "Rebar locator / cover",
+          "Cover 38–84 mm; 10 mm ties @ 115–130 mm",
+          "Adequate cover"
+        ],
+        [
+          "Half-cell potential",
+          "−150 to −180 mV",
+          "95% probability corrosion not active"
+        ]
+      ]
     }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "EXTENT OF INVESTIGATION"
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "520",
+          "d": "rebound hammer test locations"
+        },
+        {
+          "v": "230",
+          "d": "ultrasonic pulse velocity locations"
+        },
+        {
+          "v": "52",
+          "d": "concrete cores examined"
+        },
+        {
+          "v": "52",
+          "d": "half-cell potential readings"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "x": "ASSESSMENT PARAMETERS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Concrete surface hardness and uniformity",
+        "Compressive strength and concrete density",
+        "Carbonation depth and reinforcement cover",
+        "Electrochemical assessment of reinforcement corrosion"
+      ]
+    }
+  ],
+  [
+    {
+      "type": "h",
+      "x": "OVERALL CONDITION ASSESSMENT"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Concrete strength of 37–42 MPa",
+        "Approximately 90% homogeneous concrete based on UPV grading",
+        "Shallow carbonation depth of 2–3 mm",
+        "Adequate reinforcement cover based on the reported measurements",
+        "Half-cell readings indicate a 95% probability that corrosion is not active"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "KEY CONTRIBUTION"
+    },
+    {
+      "type": "p",
+      "x": "Assessment of the 1952 in-situ concrete found it to be sound, with measured strengths of 37–42 MPa and no indication of active corrosion from the reported half-cell results. The findings support a repair and seismic-upgrade approach rather than wholesale replacement."
+    },
+    {
+      "type": "h",
+      "x": "CONSERVATION IMPLICATION"
+    },
+    {
+      "type": "p",
+      "x": "The assessment provides a technical basis for prioritising repairs and seismic upgrading while retaining the existing building fabric."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s57_1.jpg",
@@ -5262,7 +5742,16 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s56_6.jpg",
+    "cap": "Secretariat Building, Capitol Complex, Chandigarh"
+   },
+   {
+    "f": "s62_1.jpg",
+    "cap": "Mahakaleshwar Temple, Ujjain"
+   }
+  ]
  },
  "64": {
   "n": 64,
@@ -5427,7 +5916,12 @@ window.PPT_SLIDES = {
     }
    ]
   ],
-  "imgs": []
+  "imgs": [
+   {
+    "f": "s65_1.jpg",
+    "cap": "Post-disaster field damage survey"
+   }
+  ]
  },
  "66": {
   "n": 66,
@@ -6415,6 +6909,16 @@ window.PPT_SLIDES = {
     {
      "type": "h",
      "x": "FRP"
+    },
+    {
+      "type": "list",
+      "items": [
+            "Structural Strengthening: Application of FRP composites for strengthening and rehabilitation of distressed reinforced-concrete structural elements.",
+            "Seismic Retrofitting: Use of FRP wrapping and strengthening techniques to improve the seismic performance and confinement of vulnerable structural members.",
+            "Enhanced Structural Performance: Improvement in load-carrying capacity, confinement, ductility and resistance to structural deterioration.",
+            "Hybrid Retrofitting: Integration of FRP strengthening with shotcrete-based rehabilitation techniques for improving the performance of existing buildings.",
+            "Lifeline Infrastructure: Application of advanced strengthening techniques in the rehabilitation of important buildings requiring improved structural safety and resilience."
+        ]
     }
    ]
   ],
@@ -6571,6 +7075,10 @@ window.PPT_SLIDES = {
     {
      "type": "h",
      "x": "J&K SDMA"
+    },
+    {
+     "type": "p",
+     "x": "Training programme in Jammu on multi-hazard risk assessment of buildings and enhancing structural resilience, conducted with the Jammu & Kashmir State Disaster Management Authority (JKSDMA)."
     }
    ],
    [
@@ -6591,7 +7099,7 @@ window.PPT_SLIDES = {
      "type": "list",
      "items": [
       "KEY CONTRIBUTION",
-      "Research translated into state disaster-risk policy and practice through 12 high-level engagements."
+      "Bridging research, policy and practice through technical engagement with State Disaster Management Authorities and national institutions, advancing multi-hazard risk assessment, seismic safety, structural resilience and disaster-risk reduction through expert guidance and capacity building."
      ]
     }
    ]
@@ -6614,7 +7122,8 @@ window.PPT_SLIDES = {
     "cap": "Maharashtra SDMA"
    },
    {
-    "f": "s79_5.jpg"
+    "f": "s79_5.jpg",
+    "cap": "J&K SDMA, Jammu"
    },
    {
     "f": "s79_6.jpg",
@@ -6755,13 +7264,13 @@ window.PPT_SLIDES = {
   ],
   "imgs": [
    {
-    "f": "s80_1.jpg"
+    "f": "s82_5.jpg"
    },
    {
     "f": "s80_2.jpg"
    },
    {
-    "f": "s80_3.jpg"
+    "f": "s80_3.jpeg"
    },
    {
     "f": "s80_4.jpg"
@@ -6923,9 +7432,9 @@ window.PPT_SLIDES = {
    {
     "f": "s81_3.jpg"
    },
-   {
-    "f": "s81_4.jpg"
-   },
+//    {
+//     "f": "s81_4.jpg"
+//    },
    {
     "f": "s81_5.jpg"
    },

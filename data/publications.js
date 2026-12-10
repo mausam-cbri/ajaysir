@@ -2,6 +2,10 @@
 window.PUBLICATIONS = {
  "books": [
   {
+   "text": "Pahal 2.0 : Prakriti Hunar Lokvidya – A Compendium of Rural Housing Typologies (2026), Ministry of Rural Development, Govt. of India, New Delhi.",
+   "year": 2026
+  },
+  {
    "text": "Advances and Challenges in 3D Printed Concrete (3DPC): A Holistic Approach, (2026), Material Horizons: From Nature to Nanomaterials, Springer Publication. https://doi.org/10.1007/978-981-95-8557-1",
    "year": 2026,
    "links": [
@@ -9,8 +13,11 @@ window.PUBLICATIONS = {
    ]
   },
   {
-   "text": "Futuristic Trends in Structural Engineering (2025), Lecture notes in Civil Engineering, StructE NatCon-2024, Springer Publication.",
-   "year": 2025
+   "text": "Futuristic Trends in Structural Engineering (2025), Lecture notes in Civil Engineering, StructE NatCon-2024, Springer Publication. https://doi.org/10.1007/978-981-96-9712-0_1",
+   "year": 2025,
+   "links": [
+    "https://doi.org/10.1007/978-981-96-9712-0_1"
+   ]
   },
   {
    "text": "Rudraksha: A Guidebook for Disaster Resilient Construction for Uttarakhand (Residential Buildings) (2025), CSIR Central Building Research Institute",
@@ -93,6 +100,9 @@ window.PUBLICATIONS = {
  ],
  "chapters": [
   {
+   "text": "“Seismic Assessment and Fortification Essentials (SAFE)” A Guide to Seismic Retrofitting, Seismic Academy, the 5th Annual Seismic Academy Conference on “Seismic Strengthening: From Shake to Safe”"
+  },
+  {
    "text": "Chourasia Ajay, R. Pradeep Kumar, Kanungo D.P, “Risk Assessment and Resilience to Buildings and Infrastructure in Indian Himalayan Region”, Himalayan Natural Hazards, Springer, Chapter 17, DOI: https://doi.org/10.1007/978-981-92-3784-5_17 , pp 363–385.",
    "links": [
     "https://doi.org/10.1007/978-981-92-3784-5_17"
@@ -139,8 +149,11 @@ window.PUBLICATIONS = {
    "year": 2025
   },
   {
-   "text": "Chourasia Ajay, Pradeeo R. (2025), Subsidence induced damage assessment of buildings in Joshimath, Geophysics fro Advancing Seismology.",
-   "year": 2025
+   "text": "Chourasia Ajay, Pradeeo R. (2025), Subsidence induced damage assessment of buildings in Joshimath, Geophysics for Advancing Seismology https://doi.org/10.1007/978-3-032-11111-1_12 .",
+   "year": 2025,
+   "links": [
+    "https://doi.org/10.1007/978-3-032-11111-1_12"
+   ]
   },
   {
    "text": "Chourasia Ajay, Panigrahi S.K. (2021). Numerical Analysis of Qutb Minar Using Non-Linear Plastic-Damage Macro Model for Constituent Masonry, IOP e-book - Modelling and Computations in Vibration Problems, Ed.: S. Chakraverty et al., Volume 1: Numerical and Semi-Analytical Methods, DOI:10.1088/978-0-7503-3483-9ch14, IOP Publishing Ltd 2021,PP 14.1-14.14.",
@@ -151,16 +164,25 @@ window.PUBLICATIONS = {
    "year": 2021
   },
   {
-   "text": "S. Pijush, Singhal S., Chourasia Ajay (2021).’’ Seismic Performance Assessment of Reinforced Concrete Building with Precast Shear Wall’’, Journal of Seismic Hazards and Risk, Lecture Notes, Springer, Singapore.,pp 95-107.",
-   "year": 2021
+   "text": "S. Pijush, Singhal S., Chourasia Ajay (2021).’’ Seismic Performance Assessment of Reinforced Concrete Building with Precast Shear Wall’’, Journal of Seismic Hazards and Risk, Lecture Notes in Civil Engineering, Vol. 116, Springer, pp. 95–107, https://doi.org/10.1007/978-981-15-9976-7_10 .",
+   "year": 2021,
+   "links": [
+    "https://doi.org/10.1007/978-981-15-9976-7_10"
+   ]
   },
   {
-   "text": "C Patel. S K Panigrahi. Chourasia Ajay, Timir Roy, A Bagchi, L Tirca. (2020) Wavelet Transformation Approach for Damage Identification of Steel Structure, Model Recent trends in wave mechanics and vibrations, Springer Publisher, ISBN 978-981-15-0286-6 Chapter- 18.",
-   "year": 2020
+   "text": "C Patel. S K Panigrahi. Chourasia Ajay, Timir Roy, A Bagchi, L Tirca. (2020) Wavelet Transformation Approach for Damage Identification of Steel Structure, Model Recent trends in wave mechanics and vibrations, Springer Publisher, ISBN 978-981-15-0286-6 Chapter- 18 https://doi.org/10.1007/978-981-15-0287-3_18 .",
+   "year": 2020,
+   "links": [
+    "https://doi.org/10.1007/978-981-15-0287-3_18"
+   ]
   },
   {
-   "text": "Bisht, R. S., Panigrahi, S. K., Kumar, D., Kumar, N., Kumar, P., Ali, S. S., and Chourasia, A., (2020), Dynamic Analysis of Mini Climbing Crane, Recent Trends in Wave Mechanics and Vibrations (pp. 259-269). Springer, Singapore. (ISBN 978-981-15-0287-3).",
-   "year": 2020
+   "text": "Bisht, R. S., Panigrahi, S. K., Kumar, D., Kumar, N., Kumar, P., Ali, S. S., and Chourasia, A., (2020), Dynamic Analysis of Mini Climbing Crane, Recent Trends in Wave Mechanics and Vibrations (pp. 259-269). Springer, Singapore. (ISBN 978-981-15-0287-3) https://doi.org/10.1007/978-981-15-0287-3_19",
+   "year": 2020,
+   "links": [
+    "https://doi.org/10.1007/978-981-15-0287-3_19"
+   ]
   },
   {
    "text": "Agrawal S., Chourasia Ajay (2007). ‘Assessment of Seismic Vulnerability of Existing Building Stocks, Chapter in Book on ‘Disaster Management in India’, New Royal Book Co., Lucknow, ISBN:81-89267-57-4, pp 284-297, 2007.",
@@ -181,6 +203,20 @@ window.PUBLICATIONS = {
  ],
  "international": [
   {
+   "text": "S Ganesh , Chourasia A, Kumar Pradeep R (2026), “Slope-Structure interaction analyses of damaged Hydropower structure for retrofit design” Indian Geotechnical Journal, Springer https://doi.org/10.1007/s40098-026-01659-3",
+   "year": 2026,
+   "links": [
+    "https://doi.org/10.1007/s40098-026-01659-3"
+   ]
+  },
+  {
+   "text": "Chourasia A, Pain A, Das S, Dwivedi A, Sarkar S, Kanungo D.P, Pandit K (2026), “Subsidence monitoring at Pakyong Greenfield Airport in Sikkim Himalaya, India” Journal of Earth System Science, Indian Academy of Sciences 2026, https://doi.org/10.1007/s12040-026-02979-x",
+   "year": 2026,
+   "links": [
+    "https://doi.org/10.1007/s12040-026-02979-x"
+   ]
+  },
+  {
    "text": "Kumar Pradeep R, Chourasia A., “A sequence-aware structural framework under earthquake doublets: Implications for India”, Current Science (Communicated)",
    "status": "Communicated"
   },
@@ -189,17 +225,8 @@ window.PUBLICATIONS = {
    "status": "Accepted"
   },
   {
-   "text": "S Ganesh , Chourasia A, Kumar Pradeep R, “Slope-Structure interaction analyses of damaged Hydropower structure for retrofit design” Indian Geotechnical Journal, Springer (Accepted)",
-   "status": "Accepted"
-  },
-  {
    "text": "Kumar Pradeep R, Chourasia A., “Evolution of peak ground acceleration levels: global trends from selected international case studies and implications for India”, Current Science, Vol. 131, No. 2, 25 July 2026",
    "year": 2026
-  },
-  {
-   "text": "Chourasia A, Pain A (2026), “Subsidence monitoring at Pakyong Greenfield Airport in Sikkim Himalaya, India” Journal of Earth System Science, (In-Print)",
-   "year": 2026,
-   "status": "In print"
   },
   {
    "text": "Banjara N.K., Chourasia A. (2026), “Advancing Fire Safety in Buildings: Performance Evaluation of Conventional, 3D Printed, and Agro-Industrial Waste-Based Concrete” Sustainable and Resilient Infrastructure, https://doi.org/10.1080/23789689.2026.2696188",
@@ -307,11 +334,6 @@ window.PUBLICATIONS = {
    ]
   },
   {
-   "text": "Kumar, G.S., Chourasia A., Kumar P.K; “Slope-Structure interaction analyses of damaged Hydropower structure for retrofit design”, Natural Hazards (Submitted), 2024",
-   "year": 2024,
-   "status": "Submitted"
-  },
-  {
    "text": "Panigrahi, S. K., Bisht, R., Patel, C. and Chourasia, A., (2024), “Cross-correlation difference matrix based structural damage detection approach for building structures” Journal of Civil Structural Health Monitoring, 14:1439–1453, https://doi.org/10.1007/s13349-024-00781-1",
    "year": 2024,
    "links": [
@@ -319,8 +341,11 @@ window.PUBLICATIONS = {
    ]
   },
   {
-   "text": "Sonkar, C., McCrum, D., Chourasia, A., and Behera, S. (2024). “Axial resistance of cold-formed steel built-up I-section and single C-section wall panels with varied sheathing configurations subjected to interactive buckling: experimental and analytical investigations”, October 2024, Australian Journal of Structural Engineering, DOI: 10.1080/13287982.2024.2401795",
-   "year": 2024
+   "text": "Sonkar, C., Dalbehera MM., Chourasia, A. (2024). “Axial resistance of cold-formed steel built-up I-section and single C-section wall panels with varied sheathing configurations subjected to interactive buckling: experimental and analytical investigations”, October 2024, Australian Journal of Structural Engineering, DOI: https://doi.org/10.1080/13287982.2024.2401795",
+   "year": 2024,
+   "links": [
+    "https://doi.org/10.1080/13287982.2024.2401795"
+   ]
   },
   {
    "text": "Chourasia Ajay, Kapoor, A., Singhal, S. (2024). “Sensitivity analysis on seismic evaluation and retrofitting of lifeline buildings”, Natural Hazards, Springer (Under review)",
@@ -328,8 +353,11 @@ window.PUBLICATIONS = {
    "status": "Under review"
   },
   {
-   "text": "Chourasia, Ajay. Pal, B, Kapoor, A., Ramancharla, P.K (2024)., “Influence of Mix-Constituents and Curing Temperature on the Printability and Compressive Strength of Agro-Industrial Waste-based Ternary Geopolymer Binder”, Journal of Building Engineering (Q1,SCI).",
-   "year": 2024
+   "text": "Chourasia, Ajay. Pal, B, Kapoor, A., Ramancharla, P.K (2024)., “Influence of Mix-Constituents and Curing Temperature on the Printability and Compressive Strength of Agro-Industrial Waste-based Ternary Geopolymer Binder”, Journal of Building Engineering (Q1,SCI). https://doi.org/10.1061/JMCEE7.MTENG-20392",
+   "year": 2024,
+   "links": [
+    "https://doi.org/10.1061/JMCEE7.MTENG-20392"
+   ]
   },
   {
    "text": "Dalbehera, MM, Sonkar. C, Chourasia A.(2024), “Lateral loading performance of bamboo shear wall with magnesium oxide sheathing panel”, Journal of Building Engineering (Q1), Elsevier, (Under review)",
@@ -358,11 +386,6 @@ window.PUBLICATIONS = {
    "links": [
     "https://doi.org/10.1108/JSFE-10-2023-0039"
    ]
-  },
-  {
-   "text": "Sonkar, C., McCrum, D., Chourasia, A., and Behera, S. (2024). “Axial resistance of cold-formed steel built-up I-section and single C-section wall panels with varied sheathing configurations subjected to interactive buckling: experimental and analytical investigations”, Thin-walled Structures (under review-manuscript no- TWST-D-23-02397)",
-   "year": 2024,
-   "status": "Under review"
   },
   {
    "text": "Chourasia, A., Ansari, M. M., Kapoor A., Sonkar, C. , Parashar, J. and Sharma, S. (2024), “Investigation of performance of two storey RC frame with infill ALC panels under lateral cyclic loading”, Engineering Structures (under review-manuscript no- ENGSTRUCT-D-23-06335)",
@@ -509,8 +532,11 @@ window.PUBLICATIONS = {
    "year": 2020
   },
   {
-   "text": "Kritika S.K., Singh S.K., Chourasia Ajay (2020). \"Performance of recycled fine aggregate concrete using novel mix-proportioning method\". Journal of Materials in Civil Engineering, Vo. 32(8), 04020216. DOI: 10.1061/(ASCE)MT.91943-5533.000328. (IF: 3.447)",
-   "year": 2020
+   "text": "Kritika S.K., Singh S.K., Chourasia Ajay (2020). \"Performance of recycled fine aggregate concrete using novel mix-proportioning method\". Journal of Materials in Civil Engineering, Vo. 32(8), 04020216. DOI: https://doi.org/10.1061/(ASCE)MT.1943-5533.0003289 . (IF: 3.447)",
+   "year": 2020,
+   "links": [
+    "https://doi.org/10.1061/(ASCE)MT.1943-5533.0003289"
+   ]
   },
   {
    "text": "Kritika S.K., Singh S.K., Chourasia Ajay (2020). \"Alternative fine Aggregates in production of sustainable concrete-A review’’, Journal of Cleaner Production, Vol. 268,122089.DOI:10.1016/j.jclepro.2020.122089. (IF: 9.668)",
@@ -595,10 +621,6 @@ window.PUBLICATIONS = {
   }
  ],
  "national": [
-  {
-   "text": "Chourasia A, Ansari, M.M., Kapoor A, Eswar M, Parashar J, K Sugam.,” Seismic Performance of Prefabricated Prefinished Volumetric Construction (PPVC) Concrete Building”, Journal of Building Engineering, SCI, Q1, IF 7.4., March, 2026",
-   "year": 2026
-  },
   {
    "text": "Kapoor A, Chourasia A, Thakur S, (2025) The Impact of Accelerators on Compressive Strength and Setting Time of Agro-Industrial Ash Blended Cement for Achieving High Early Strength in 3D Concrete Printing. J. of Structural Engineering Digest.",
    "year": 2025
@@ -928,6 +950,10 @@ window.PUBLICATIONS = {
    "year": 2018
   },
   {
+   "text": "Chourasia A, Singhal S, Parashar J (2017), “Seismic Performance of Prefab RC Shear Walls: A Review” Conference on Infrastructure Sustainability in Hilly Regions”, (CISHR 2017), NIT Uttarakhand, Srinagar",
+   "year": 2017
+  },
+  {
    "text": "Ahmad, S., Bhargava, P., Chourasia Ajay, (2017). “Shear Transfer Capacity of Reinforced Concrete exposed to fire’’. 4th International Conference on civil and Environmental Engineering for sustainability, Langkawi, Malaysia, 4-5 December 2019.",
    "year": 2017
   },
@@ -964,6 +990,10 @@ window.PUBLICATIONS = {
    "year": 2016
   },
   {
+   "text": "Murty C.V.R., Chourasia A, Kumar R.P., Yogendra Singh, Arun Menon (2016) “6th International Conference on Recent Advances in Geotechnical Earthquake Engineering and Soil Dynamics, India”",
+   "year": 2016
+  },
+  {
    "text": "Panigrahi, S.K., Chourasia, Ajay, Bhattacharyya, S.K. ‘Health Assessment of a Multi-storey Shear Structure using Modal Curvature Method and Genetic Algorithm’, (2015) Structural Health Monitoring and Inspection of Advanced Materials, Aerospace & Civil Infrastructure, IX-SPIE, San Diego, California, USA, March 2015.",
    "year": 2015
   },
@@ -973,6 +1003,10 @@ window.PUBLICATIONS = {
   },
   {
    "text": "Chourasia, Ajay.Settlement Induced Building Damage: Challenges.(2015). Workshop on Innovative Designs for Ground Improvement Techniques for Challenging Hilly Regions, The Institution of Engineers (I), Roorkee, Feb. 28-Mar.1, 2015.",
+   "year": 2015
+  },
+  {
+   "text": "Patel S.S., Chourasia A.P., Panigrahi S.K., Parashar J., Parvez N, Kumar M. (2015), “Damage Identification of RC Structures Using Wavelet Transformation” 12th International Conference on Vibration Problems (ICOVP 2015), IIT Guwahati; published in Procedia Engineering, Vol. 144, pp. 336–342, 10.1016/j.proeng.2016.05.141",
    "year": 2015
   },
   {
@@ -994,6 +1028,10 @@ window.PUBLICATIONS = {
   {
    "text": "Chourasia Ajay, Bhattacharyya SK, Bhargava Pradeep, Bhandari NM. (2014). “Seismic Performance of Full-scale Brick Masonry Buildings’9th International Masonry Conference (9IMC), University of Minho, Guimaraes, Portugal, July 2014.",
    "year": 2014
+  },
+  {
+   "text": "K. Pandit, A. Chourasia, S. K. Bhattacharyya (2013), “Algorithm Developed by Numerical Approach for Improving Underground Coal Recovery”, Proceedings of Indian Geotechnical Conference (IGC 2013), Roorkee, 22–24 December 2013",
+   "year": 2013
   },
   {
    "text": "Bhattacharyya, SK, Chourasia Ajay, Experiences on 2011 Sikkim Post-Earthquake Damage Assessment: Strategies for risk reduction. (2012).ISET Golden Jubilee Symposium, Roorkee, October 20-21, 2012.",
@@ -1126,6 +1164,18 @@ window.PUBLICATIONS = {
  ],
  "technical": [
   {
+   "text": "3D CONCRETE PRINTING Technical Manual for Production, Operation & Construction, (2026), Edition 1.0, ), CSIR-Central Building Research Institute (CBRI), Roorkee.",
+   "year": 2026
+  },
+  {
+   "text": "3D Concrete Printing for Rural Housing (Pmay-G), (2026), CSIR-Central Building Research Institute (CBRI), Roorkee.",
+   "year": 2026
+  },
+  {
+   "text": "Training & demonstration in the state of Uttarakhand, Tripura and Maharashtra, Quick, Cost-effective & Scalable Retrofitting Technique, Steel Twin Lintel Band (STABLE) for life enhancement of Masonry Buildings (2026), CSIR-Central Building Research Institute (CBRI), Roorkee.",
+   "year": 2026
+  },
+  {
    "text": "Steel Twin Lintel Band for B Building Life and Earthquake Safety (2025), CSIR-Central Building Research Institute, Roorkee.",
    "year": 2025
   },
@@ -1234,6 +1284,62 @@ window.PUBLICATIONS = {
   }
  ],
  "transfer": [
+  {
+   "text": "Agro-Industrial Waste based Sustainable 3D Printed Concrete Block (3DPCB) and Production Techniques.”(2026) M/s Kamakshi Metal Building Products, Andhra Pradesh",
+   "year": 2026
+  },
+  {
+   "text": "“Agro-Industrial Waste based Sustainable 3D Printed Concrete Block (3DPCB) and Production Techniques.”(2026) M/s Cretebots Digital Construction Pvt. Ltd., Thergaon, Pune",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Kamakshi Metal, Building Products, Andhra Pradesh",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Avabiz Ventures LLP, Mumbai Naka, Nashik, Maharashtra",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Sam (India) Builtwell Pvt. Ltd., Dehradun, Uttarakhand",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s National Infra Industries Ltd, New Delhi, Delhi",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Ahluwalia Contracts India Limited, West Bengal",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s EON Engineering Solutions, Pune, (MH)",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Modern Prefab Systems Pvt. Ltd., New Delhi, North East Delhi, Delhi",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Himalayan Construction, Dehradun, Uttarakhand",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Steelsoft Consulting Services, Pune, Maharashtra",
+   "year": 2026
+  },
+  {
+   "text": "“Prefabricated Hybrid Light-Gauge Steel Building System (PH-LGS) Technology For Multi- Storey Buildings Up To G+10 Storey.” (2026), M/s Nipani Infra And Industries Pvt. Ltd., MP",
+   "year": 2026
+  },
+  {
+   "text": "“Indigenous Low-Cost Fire Testing System Technology for Sandwich Wall Panels.” (2026), M/s R J Infratech, New Delhi",
+   "year": 2026
+  },
+  {
+   "text": "“Sheathing-Integrated Structural Optimization Technology for Cost-Effective Light-Gauge Steel (LGS) Construction.” (2026), M/s Steelsoft Consulting Services LLP, Pune.",
+   "year": 2026
+  },
   {
    "text": "“Novel Cost Effective Surficial Geometric Imperfection Measurement Device.” (2025), M/s. Ocean Enterprises, Haridwar.",
    "year": 2025

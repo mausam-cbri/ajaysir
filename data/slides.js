@@ -26,22 +26,22 @@ window.SLIDES = [
   "src": "assets/slides/pic6.jpg",
   "label": "COVID-19 Makeshift Hospitals: Rapid Prefabricated Healthcare"
  },
- {
-  "src": "assets/slides/pic7.jpg",
-  "label": "Joshimath Subsidence Zone"
- },
+//  {
+//   "src": "assets/slides/pic7.jpg",
+//   "label": "Joshimath Subsidence Zone"
+//  },
  {
   "src": "assets/slides/pic8.jpg",
   "label": "Capitol Complex, Chandigarh"
  },
- {
-  "src": "assets/slides/pic9.jpg",
-  "label": "Structural Health Assessment & Rehabilitation"
- },
- {
-  "src": "assets/slides/pic10.jpg",
-  "label": "Post-Earthquake Reconstruction in Nepal: Health Sector"
- },
+//  {
+//   "src": "assets/slides/pic9.jpg",
+//   "label": "Structural Health Assessment & Rehabilitation"
+//  },
+//  {
+//   "src": "assets/slides/pic10.jpg",
+//   "label": "Post-Earthquake Reconstruction in Nepal: Health Sector"
+//  },
  {
   "src": "assets/slides/pic11.jpg",
   "label": "Rehabilitation of Kedarnath Dham"
@@ -58,9 +58,37 @@ window.SLIDES = [
   "src": "assets/slides/pic14.jpg",
   "label": "Engagements with SDMAs & Professional Bodies"
  },
+//  {
+//   "src": "assets/slides/pics1.jpg",
+//   "label": "Research showcase"
+//  },
  {
-  "src": "assets/slides/pics1.jpg",
-  "label": "Research showcase"
+  "src": "assets/slides/pics15.jpeg",
+  "label": "Lecture on Advancing Seismic Resilience of 3D-Printed Concrete Buildings in IIIT Hyderabad"
+ },
+  {
+  "src": "assets/slides/pics16.jpeg",
+  "label": "Panel discussion on Advancing Seismic Resilience of 3D-Printed Concrete Buildings"
+ },
+  {
+  "src": "assets/slides/pics17.jpeg",
+  "label": "Workshop in IIIT Hyderabad"
+ },
+  {
+  "src": "assets/slides/pics18.jpeg",
+  "label": "Lecture on Advancing Seismic Resilience of 3D-Printed Concrete Buildings in IIIT Hyderabad"
+ },
+  {
+  "src": "assets/slides/1.JPG.jpeg",
+  "label": "Launch of MITTI-ATLAS"
+ },
+  {
+  "src": "assets/slides/2.JPG.jpeg",
+  "label": "Technology Transfer ceremony"
+ },
+  {
+  "src": "assets/slides/5.JPG.jpeg",
+  "label": "Launch of MITTI-ATLAS and Technology Transfer ceremony"
  },
  {
   "src": "assets/slides/pics2.jpg",
@@ -78,14 +106,14 @@ window.SLIDES = [
   "src": "assets/slides/pics5.jpg",
   "label": "Research showcase"
  },
- {
-  "src": "assets/slides/pics6.jpg",
-  "label": "Research showcase"
- },
- {
-  "src": "assets/slides/pics7.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/pics6.jpg",
+//   "label": "Research showcase"
+//  },
+//  {
+//   "src": "assets/slides/pics7.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pics8.jpg",
   "label": "Research showcase"
@@ -126,22 +154,22 @@ window.SLIDES = [
   "src": "assets/slides/nepal.jpg",
   "label": "Nepal library inaugration"
  },
- {
-  "src": "assets/slides/nepal1.jpg",
-  "label": "Nepal library inaugration"
- },
- {
-  "src": "assets/slides/pic15.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/nepal1.jpg",
+//   "label": "Nepal library inaugration"
+//  },
+//  {
+//   "src": "assets/slides/pic15.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pic16.jpg",
   "label": "Research showcase"
  },
- {
-  "src": "assets/slides/pic17.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/pic17.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pic18.jpg",
   "label": "Research showcase"
@@ -190,30 +218,30 @@ window.SLIDES = [
   "src": "assets/slides/pic29.jpg",
   "label": "Research showcase"
  },
- {
-  "src": "assets/slides/pic30.jpg",
-  "label": "Research showcase"
- },
- {
-  "src": "assets/slides/pic31.jpg",
-  "label": "Research showcase"
- },
- {
-  "src": "assets/slides/pic32.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/pic30.jpg",
+//   "label": "Research showcase"
+//  },
+//  {
+//   "src": "assets/slides/pic31.jpg",
+//   "label": "Research showcase"
+//  },
+//  {
+//   "src": "assets/slides/pic32.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pic33.jpg",
   "label": "Research showcase"
  },
- {
-  "src": "assets/slides/pic34.jpg",
-  "label": "Research showcase"
- },
- {
-  "src": "assets/slides/pic35.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/pic34.jpg",
+//   "label": "Research showcase"
+//  },
+//  {
+//   "src": "assets/slides/pic35.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pic36.jpg",
   "label": "Research showcase"
@@ -222,14 +250,14 @@ window.SLIDES = [
   "src": "assets/slides/pic37.jpg",
   "label": "Research showcase"
  },
- {
-  "src": "assets/slides/pic38.jpg",
-  "label": "Research showcase"
- },
- {
-  "src": "assets/slides/pic39.jpg",
-  "label": "Research showcase"
- },
+//  {
+//   "src": "assets/slides/pic38.jpg",
+//   "label": "Research showcase"
+//  },
+//  {
+//   "src": "assets/slides/pic39.jpg",
+//   "label": "Research showcase"
+//  },
  {
   "src": "assets/slides/pic40.jpg",
   "label": "Research showcase"

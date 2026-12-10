@@ -70,6 +70,8 @@ function renderBlock(b){
     case 'stats':return '<div class="stats">'+b.items.map(function(s){return '<div class="stat"><div class="v">'+esc(s.v)+'</div><div class="d">'+esc(s.d)+'</div></div>'}).join('')+'</div>';
     case 'chips':return '<div class="cloud">'+b.items.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>';
     case 'table':return '<div class="tscroll"><table class="t">'+b.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</table></div>';
+    /* numbered list: each item {t:title, d:detail}; layout "stack" puts the detail on its own line */
+    case 'olist':return '<ol class="olist'+(b.layout==='stack'?' stack':'')+'">'+b.items.map(function(x){return '<li><b>'+esc(x.t)+(b.layout==='stack'?'':':')+'</b> '+(x.d?'<span>'+esc(x.d)+'</span>':'')+'</li>'}).join('')+'</ol>';
   }return '';
 }
 function colsHTML(s){
@@ -88,6 +90,12 @@ function galleryHTML(s,gid){
   galleryCache[gid]=s.imgs;
   return '<div class="gallery'+(s.imgs.length===1?' one':'')+(isAward(s)?' awards':'')+'" data-g="'+gid+'">'+s.imgs.map(function(im,k){
     return '<figure data-k="'+k+'" tabindex="0" role="button" aria-label="Enlarge photograph '+(k+1)+(im.cap?': '+esc(im.cap):'')+'"><img src="'+IMG+im.f+'" alt="'+esc(im.cap||s.title)+'" loading="lazy" decoding="async">'+(im.cap?'<figcaption>'+esc(im.cap)+'</figcaption>':'')+'</figure>'}).join('')+'</div>';
+}
+/* UN SDG goals (Overview > Introduction): one tile per goal, in order 1-17, laid out row by row. */
+function sdgHTML(s,gid){
+  galleryCache[gid]=s.imgs.map(function(im){return {f:im.f,cap:im.sdg}});
+  return '<div class="gallery sdg" data-g="'+gid+'" aria-label="UN Sustainable Development Goals">'+s.imgs.map(function(im,k){
+    return '<figure data-k="'+k+'" tabindex="0" role="button" title="'+esc(im.sdg)+'" aria-label="Enlarge '+esc(im.sdg)+'"><img src="'+IMG+im.f+'" alt="'+esc(im.sdg)+'" loading="lazy" decoding="async"></figure>'}).join('')+'</div>';
 }
 // function slideBody(s,gid){
 //   return (s.chips.length?'<div class="chips">'+s.chips.map(function(c){return '<span class="chip '+c+'">'+c+'</span>'}).join('')+'</div>':'')+colsHTML(s)+galleryHTML(s,gid);
@@ -115,7 +123,7 @@ function slideBody(s,gid){
 
         '<div class="intro-sdg-left">' +
           '<div class="col">'+leftContent+'</div>' +
-          galleryHTML(s,gid) +
+          (s.imgs[0].sdg?sdgHTML(s,gid):galleryHTML(s,gid)) +
         '</div>' +
 
         '<div class="intro-sdg-right">' +
@@ -325,6 +333,6 @@ function fromHash(){
 }
 window.APP={esc:esc,linkify:linkify,openModal:openModal,closeModal:closeModal,show:show,projectModal:projectModal,PNAMES:PNAMES};
 initHero();initCarousel();if(window.FEATURES_INIT)window.FEATURES_INIT();
-if(!fromHash())show(0,0,false);
+if(!fromHash()||!$('#panel'))show(st.s,st.u,false);
 measure();
 })();
