@@ -154,60 +154,62 @@ window.PPT_SLIDES = {
     }
    ],
    [
+   
+{
+  "type": "h",
+  "x": "FLAGSHIP PROJECTS & PROGRAMMES"
+},
+{
+  "type": "olist",
+  "layout": "stack",
+  "items": [
     {
-     "type": "h",
-     "x": "FLAGSHIP PROJECTS & PROGRAMMES"
+      "t": "3D CONCRETE PRINTING (3DCP): FROM LABORATORY TO FIELD DEPLOYMENT",
+      "d": "Establishment of laboratory-scale and large-scale 3D concrete printing facilities; development of printable concrete materials, automation and sustainable mixes incorporating agro-industrial waste. Enabling the printing of full-scale building components and housing applications."
     },
     {
-     "type": "olist",
-     "layout": "stack",
-     "items": [
-      {
-       "t": "Development and scientific validation of confined masonry construction",
-       "d": "From material characterisation and full-scale cyclic testing to design guidelines, BIS inputs and use in 40,000+ buildings across five states."
-      },
-      {
-       "t": "Post-earthquake reconstruction of schools, libraries and hospitals in Nepal",
-       "d": "70 schools, 2 libraries and 147 hospitals across 10 districts, with the Government of Nepal and MEA, Government of India."
-      },
-      {
-       "t": "Joshimath land subsidence: building damage assessment, vulnerability mapping and reconstruction support",
-       "d": "2,364 buildings assessed over about 2.8 km² in nine zones; spatial vulnerability maps for rehabilitation and planning."
-      },
-      {
-       "t": "CSIR Mission Mode Project on Fast, Durable and Energy-Efficient Mass Housing",
-       "d": "Nodal Officer (2018–2020): prefabricated systems, construction mechanisation and typified affordable-housing designs."
-      },
-      {
-       "t": "Development of COVID-19 makeshift hospitals",
-       "d": "Prefabricated, rapidly deployable hospitals with 1,000+ beds at ten locations; technology transferred to industry."
-      },
-      {
-       "t": "Establishment and development of 3D concrete printing facilities",
-       "d": "Laboratory-scale and large-scale 3DCP facilities; sustainable printable concrete using agro-industrial waste."
-      },
-      {
-       "t": "CSIR Fast Track Mission Mode Project on Safe and Sustainable Climate-Resilient Buildings for India",
-       "d": "Nodal Officer (2023–2025): region-specific technologies, demonstrated at Roorkee, Leh, Pilani and Jorhat."
-      },
-      {
-       "t": "Structural health monitoring of buildings, bridges and critical infrastructure",
-       "d": "Sensor-based monitoring of the New Parliament Building, New Kalwa Bridge and Pakyong Airport, Sikkim."
-      },
-      {
-       "t": "Development of robotic inspection and mechanised sewage-cleaning systems",
-       "d": "Remotely controlled robot for inspection, cleaning and trenchless GFRP retrofitting of 75–300 mm sewer pipes."
-      },
-      {
-       "t": "Disaster risk assessment and seismic vulnerability reduction",
-       "d": "Risk assessment of Himalayan towns, earthquake risk scenarios and retrofit of lifeline buildings."
-      },
-      {
-       "t": "Heritage conservation and structural rehabilitation",
-       "d": "Konark Temple, Rajghat, Shri Kedarnath Dham, Mahakaleshwar Temple Complex and Chittorgarh Fort."
-      }
-     ]
+      "t": "LIGHT HOUSE PROJECTS: EMERGING CONSTRUCTION TECHNOLOGIES FOR HOUSING",
+      "d": "Development, demonstration and evaluation of emerging construction technologies under the Light House Projects programme (2018–2022), advancing innovative, durable and scalable solutions for affordable mass housing."
     },
+    {
+      "t": "CONSTRUCTION TECHNOLOGY PARK & INNOVATION ECOSYSTEM",
+      "d": "Development of research and demonstration infrastructure for emerging construction technologies, including the Construction Technology Park and the incubation initiative on Construction Technology for Buildings under the Affordable Sustainable Housing Accelerator (ASHA), Ministry of Housing and Urban Affairs."
+    },
+    {
+      "t": "RURAL HOUSING TRANSFORMATION: MoRD & PMAY-G",
+      "d": "Architectural and structural validation of rural housing designs for PMAY-G, Ministry of Rural Development, Government of India (2017–2018), alongside development, design and demonstration of rural housing schemes and climate-responsive housing solutions."
+    },
+    {
+      "t": "KEDARNATH DHAM: TECHNICAL SUPPORT FOR RECONSTRUCTION",
+      "d": "Technical advice and design review for reconstruction of Shri Kedarnath Dham, Uttarakhand, including structural engineering inputs to support safe and resilient infrastructure development."
+    },
+    {
+      "t": "COVID-19 EMERGENCY HOSPITALS: RAPID DEPLOYMENT",
+      "d": "Development, planning, design and construction of prefabricated makeshift hospitals at multiple locations, including Shimla, Tanda, Nalagarh, Una, Mandi, Bathinda and the NDRF pilot facility at Ghaziabad. Contributed to rapid deployment of emergency healthcare infrastructure."
+    },
+    {
+      "t": "NEPAL POST-EARTHQUAKE RECONSTRUCTION: HEALTH & EDUCATION INFRASTRUCTURE",
+      "d": "Planning, design and construction audit for disaster-resilient health infrastructure, schools and libraries in Nepal, in collaboration with the Ministry of External Affairs, Government of India, and the Government of Nepal."
+    },
+    {
+      "t": "CONFINED MASONRY: SEISMICALLY RESILIENT CONSTRUCTION",
+      "d": "Experimental evaluation of confined masonry buildings under earthquake and quasi-static lateral loading; development of design approaches using different masonry units, with contributions to guidelines, standards and large-scale implementation."
+    },
+    {
+      "t": "EARTHQUAKE RISK ASSESSMENT & SEISMIC VULNERABILITY REDUCTION",
+      "d": "Risk assessment of towns in the Indian Himalayan Region, including Uttarakhand and Himachal Pradesh; development of earthquake risk scenarios, vulnerability assessment methodologies and strategies for strengthening critical lifeline infrastructure."
+    },
+    {
+      "t": "STRUCTURAL HEALTH MONITORING: NEW KALWA BRIDGE & CRITICAL INFRASTRUCTURE",
+      "d": "Structural health monitoring of the New Kalwa Bridge navigation span for Thane Municipal Corporation, alongside monitoring initiatives for major infrastructure such as the New Parliament Building."
+    },
+    {
+      "t": "AI IN STRUCTURAL ENGINEERING & ADVANCED COMPUTATIONAL MODELLING",
+      "d": "An emerging research theme connecting advanced computational modelling, structural dynamics, nonlinear analysis and data-driven approaches to improve prediction, assessment and understanding of structural behaviour."
+    }
+  ]
+}
+,
     // {
     //  "type": "list",
     //  "items": [
@@ -1394,59 +1396,100 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ "cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "4 storeys",
-       "d": "full-scale buildings testable"
-      },
-      {
-       "v": "150 T",
-       "d": "servo-hydraulic actuators, 500 mm stroke"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "4 storeys",
+          "d": "full-scale buildings testable"
+        },
+        {
+          "v": "150 T",
+          "d": "servo-hydraulic actuators, 500 mm stroke"
+        }
+      ]
     },
     {
-     "type": "h",
-     "x": "FACILITY SPECIFICATIONS"
+      "type": "h",
+      "x": "FACILITY SPECIFICATIONS"
     },
     {
-     "type": "list",
-     "items": [
-      "RC strong floor: 10.4 m × 10.0 m",
-      "Servo manifold to mount 4 servo valves",
-      "Test controller and application software",
-      "Gantry crane of 20 T capacity; fork lift and power backup",
-      "Dynamic data acquisition; contact and non-contact sensors"
-     ]
+      "type": "list",
+      "items": [
+        "RC strong floor: 10.4 m × 10.0 m",
+        "Servo manifold to mount 4 servo valves",
+        "Test controller and application software",
+        "Gantry crane of 20 T capacity; fork lift and power backup",
+        "Dynamic data acquisition; contact and non-contact sensors"
+      ]
     },
     {
-     "type": "list",
-     "items": [
-      "KEY CONTRIBUTION",
-      "Established a national facility for full-scale seismic testing of multi-storey buildings and structural systems."
-     ]
+      "type": "list",
+      "items": [
+        "KEY CONTRIBUTION",
+        "Established a national facility for full-scale seismic testing of multi-storey buildings and structural systems."
+      ]
     }
-   ],
-   [
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "12.5 m",
-       "d": "high RC reaction wall (10 m × 1.8 m)"
-      },
-      {
-       "v": "210 bar",
-       "d": "hydraulic power unit, 300 lpm"
-      }
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "12.5 m",
+          "d": "high RC reaction wall (10 m × 1.8 m)"
+        },
+        {
+          "v": "210 bar",
+          "d": "hydraulic power unit, 300 lpm"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "x": "TESTING CAPABILITIES"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Full-scale testing of multi-storey building systems",
+        "Seismic performance evaluation of structural systems",
+        "Controlled structural loading using servo-hydraulic actuators",
+        "Evaluation of structural response under applied loading",
+        "Testing of full-scale building components and assemblies"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "MEASUREMENT & DATA ACQUISITION"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dynamic response monitoring during structural tests",
+        "Contact and non-contact sensor-based measurements",
+        "Data acquisition through dedicated test-control software",
+        "Documentation and analysis of structural behaviour",
+        "Experimental assessment to support seismic research"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "RESEARCH APPLICATIONS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Seismic testing and validation of building systems",
+        "Experimental investigation of structural performance",
+        "Evaluation of innovative construction technologies",
+        "Research support for safer and more resilient buildings"
+      ]
+    }
+  ]
+],
   "imgs": [
    {
     "f": "s14_1.jpg",
@@ -2185,36 +2228,83 @@ window.PPT_SLIDES = {
    "EXPERIMENTAL",
    "TECHNOLOGICAL"
   ],
-  "cols": [
-   [
+  
+"cols": [
+  [
     {
-     "type": "h",
-     "x": "COMBINED IN-PLANE AND OUT-OF-PLANE LOADING TEST"
+      "type": "h",
+      "x": "COMBINED IN-PLANE AND OUT-OF-PLANE LOADING TEST"
     },
     {
-     "type": "p",
-     "x": "Structural detailing of PDLS with backfill sand"
+      "type": "p",
+      "x": "Structural detailing of PDLS with backfill sand"
     },
     {
-     "type": "h",
-     "x": "OBSERVATIONS"
+      "type": "h",
+      "x": "OBSERVATIONS"
     },
     {
-     "type": "list",
-     "items": [
-      "Flexural cracks (high aspect ratio) and notable out-of-plane movement from backfill pressure",
-      "No out-of-plane buckling at centre: large wall thickness gives high stiffness",
-      "No debonding between cast-in-situ and precast concrete"
-     ]
+      "type": "list",
+      "items": [
+        "Flexural cracks (high aspect ratio) and notable out-of-plane movement from backfill pressure",
+        "No out-of-plane buckling at centre: large wall thickness gives high stiffness",
+        "No debonding between cast-in-situ and precast concrete"
+      ]
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "In-plane load vs displacement (hysteresis)"
-    }
-   ]
   ],
+  [
+    {
+      "type": "p",
+      "x": "In-plane load vs displacement (hysteresis)"
+    },
+    {
+      "type": "h",
+      "x": "STRUCTURAL RESPONSE"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Combined in-plane and out-of-plane loading used to examine wall behaviour under lateral earth pressure",
+        "Hysteresis response illustrates the relationship between applied in-plane load and wall displacement",
+        "Interaction between lateral loading and backfill-induced pressure examined"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "KEY EXPERIMENTAL FINDINGS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Flexural cracking observed under combined loading",
+        "Notable out-of-plane movement associated with backfill pressure",
+        "No out-of-plane buckling at the centre of the wall",
+        "No debonding between precast and cast-in-situ concrete"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "ENGINEERING SIGNIFICANCE"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Highlights the role of wall thickness and stiffness in resisting out-of-plane movement",
+        "Provides experimental evidence on precast wall behaviour under lateral earth pressure",
+        "Offers insight into the performance of precast-to-cast-in-situ concrete interfaces"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "OVERALL OUTCOME"
+    },
+    {
+      "type": "p",
+      "x": "The experiment documents the combined loading behaviour of a precast RC structural wall, including cracking, out-of-plane movement and interface performance under backfill pressure."
+    }
+  ]
+],
+
   "imgs": [
    {
     "f": "s25_1.jpg"
@@ -6231,101 +6321,161 @@ window.PPT_SLIDES = {
    "SOCIETAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+  
+"cols": [
+  [
+    // {
+    //   "type": "h",
+    //   "x": "FANI IMPACT"
+    // },
     {
-     "type": "h",
-     "x": "FANI IMPACT"
+      "type": "h",
+      "x": "FANI IMPACT & CSIR-CBRI SUPPORT"
     },
     {
-     "type": "h",
-     "x": "CSIR-CBRI SUPPORT"
+      "type": "p",
+      "x": "Extremely severe cyclone hit Odisha in May 2019: 200 km/h winds, 1.5 m storm surge and very heavy rain, causing severe damage across four districts."
     },
     {
-     "type": "p",
-     "x": "Extremely severe cyclone hit Odisha in May 2019: 200 km/h winds, 1.5 m storm surge, very heavy rain; severe damage in 4 districts"
+      "type": "list",
+      "items": [
+        "Government of Odisha sought technical design and support from CSIR-CBRI",
+        "Four housing typologies with a minimum 25 m² plinth area, with techniques and specifications for three zones",
+        "Zone I: Near-sea areas exposed to severe corrosion, cyclones and floods",
+        "Zone II: Inland areas away from the sea, with lower corrosion exposure",
+        "Zone III: Hilly and plain regions relatively unaffected by the cyclone",
+        "Training of local masons and engineers"
+      ]
     },
     {
-     "type": "list",
-     "items": [
-      "Govt of Odisha sought technical design and support from CSIR-CBRI",
-      "Four typologies of min. 25 m² plinth area with techniques and specifications for three zones",
-      "Zone I: near sea: severe corrosion, cyclone, floods",
-      "Zone II: away from sea: little corrosion",
-      "Zone III: hills and plains unaffected by cyclone",
-      "Training of masons and engineers"
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "175–185 km/h",
+          "d": "maximum sustained wind speed"
+        },
+        {
+          "v": "41",
+          "d": "reported deaths"
+        },
+        {
+          "v": "14 million",
+          "d": "people affected"
+        },
+        {
+          "v": "14",
+          "d": "districts affected"
+        }
+      ]
     },
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "175–185 km/h",
-       "d": "max. sustained wind"
-      },
-      {
-       "v": "41",
-       "d": "deaths"
-      },
-      {
-       "v": "14 mn",
-       "d": "people affected"
-      },
-      {
-       "v": "14",
-       "d": "districts hit"
-      }
-     ]
+      "type": "h",
+      "x": "CONSTRUCTION TECHNIQUES"
     },
     {
-     "type": "h",
-     "x": "CONSTRUCTION TECHNIQUES"
+      "type": "list",
+      "items": [
+        "Precast RC plank and joist roofing systems",
+        "Precast staircases",
+        "Local clay bricks, stone blocks, cement fly-ash bricks and laterite stone for walls",
+        "Construction detailing for improved resistance to cyclones, floods, storm surge and corrosion"
+      ]
     },
     {
-     "type": "list",
-     "items": [
-      "Precast RC plank & joists for roofing; precast stairs",
-      "Local clay bricks, stone blocks, cement fly-ash bricks, laterite stone for walls",
-      "Strengthening against cyclone, floods, surge and corrosion (BIS & NDMA)"
-     ]
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "16,000",
-       "d": "villages impacted"
-      },
-      {
-       "v": "51",
-       "d": "urban local bodies affected"
-      },
-      {
-       "v": "1.6 lakh",
-       "d": "electric poles damaged"
-      },
-      {
-       "v": "2 lakh",
-       "d": "houses to rebuild (PMAY-G)"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "16,000",
+          "d": "villages impacted"
+        },
+        {
+          "v": "51",
+          "d": "urban local bodies affected"
+        },
+        {
+          "v": "1.6 lakh",
+          "d": "electric poles damaged"
+        },
+        {
+          "v": "2 lakh",
+          "d": "houses identified for rebuilding under PMAY-G"
+        }
+      ]
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Plans: types 1–4"
-    },
-    {
-     "type": "p",
-     "x": "3D frame"
-    },
-    {
-     "type": "p",
-     "x": "RC plank roof"
-    }
-   ]
   ],
+  [
+    {
+      "type": "h",
+      "x": "DISASTER-RESILIENT HOUSING DESIGN"
+    },
+    {
+      "type": "p",
+      "x": "Four standardised housing typologies were developed to support safe, durable and locally adaptable reconstruction in cyclone-affected Odisha."
+    },
+    {
+      "type": "h",
+      "x": "FOUR HOUSING TYPOLOGIES"
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "4",
+          "d": "housing plan typologies"
+        },
+        {
+          "v": "25 m²",
+          "d": "minimum plinth area"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "x": "DESIGN CONFIGURATIONS"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Plans: Types 1–4, offering different housing configurations",
+        "3D frame construction system",
+        "RC plank roofing system",
+        "Precast components for faster and more efficient construction"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "ZONE-WISE DESIGN ADAPTATION"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Zone I – Coastal: enhanced attention to cyclone winds, flooding, storm surge and corrosion",
+        "Zone II – Inland: construction specifications suited to areas away from direct coastal exposure",
+        "Zone III – Hills and plains: housing solutions adapted to regional site conditions"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "IMPLEMENTATION & CAPACITY BUILDING"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Preparation of technical designs and construction specifications",
+        "Guidance for selection of locally available construction materials",
+        "Training of masons and engineers",
+        "Technical support for disaster-resilient rural housing reconstruction"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "KEY CONTRIBUTION",
+        "Translated post-cyclone damage assessment into four region-responsive housing typologies, combining appropriate construction technologies, locally available materials and technical capacity building for resilient rural reconstruction."
+      ]
+    }
+  ]
+],
   "imgs": [
    {
     "f": "s70_1.jpg",
