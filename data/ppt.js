@@ -564,144 +564,99 @@ window.PPT_SLIDES = {
    "EXPERIMENTAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "7",
-       "d": "patents: 4 filed, 3 in pipeline"
-      },
-      {
-       "v": "10",
-       "d": "technologies transferred to industry"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "7",
+          "d": "Total patent entries"
+        },
+        {
+          "v": "4",
+          "d": "Filed with reference numbers"
+        },
+        {
+          "v": "3",
+          "d": "In pipeline"
+        }
+      ]
     },
     {
-     "type": "h",
-     "x": "PATENTS"
+      "type": "h",
+      "x": "PATENTS FILED / IN PIPELINE"
     },
     {
-     "type": "p",
-     "x": "Deformed head bars: mechanical anchorage for RC beam-column joints"
-    },
-    {
-     "type": "p",
-     "x": "Round Boulders Mortar (RBM) units for masonry"
-    },
-    {
-     "type": "p",
-     "x": "Steel jacketing to strengthen coal pillars for underground coal recovery"
-    },
-    {
-     "type": "p",
-     "x": "3-D Deformometer: prism deformation in three directions"
-    },
-    {
-     "type": "p",
-     "x": "Agro-industrial waste based 3D printed concrete block (3DPCB) units"
-    },
-    {
-     "type": "p",
-     "x": "Multi-usable self-rescue descent system"
-    },
-    {
-     "type": "p",
-     "x": "Semi-automatic wall plastering machine"
+      "type": "list",
+      "items": [
+        "FILED (2021) | Deformed Head Bars as Mechanical Anchorage System for Reinforced Concrete Beam-Column Joints | Ref. 0013NF2021",
+        "FILED (2018) | Round Boulders Mortar (RBM) Units for Masonry Works | Ref. 0168/NF/2018",
+        "FILED (2018) | Steel Jacketing Technique for Strengthening Coal Pillars | Ref. 0156/NF/2018",
+        "FILED (2015) | 3-D Deformometer for Measurement of Prism Deformation in Three Perpendicular Directions | No. 444/DEL/2015",
+        "IN PIPELINE (2025) | Multi-usable Self-Rescue Descent System and Method Thereof",
+        "IN PIPELINE (2025) | Agro-Industrial Waste Based 3D Printed Concrete Block (3DPCB) Units and Production Method",
+        "IN PIPELINE | Semi-automatic Wall Plastering Machine"
+      ]
     }
-   ],
-   [
-    {
-     "type": "h",
-     "x": "TECHNOLOGIES TRANSFERRED: SELECTED LICENSEES"
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "3",
-       "d": "industry meets organised"
-      }
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Headed bars: mechanical anchorage in RC beam-column joints",
-      "B.G. Shirke Construction Technology, Pune · 2020"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Prefab, foldable makeshift COVID-19 hospital",
-      "Everest Industries, Roorkee; JT & Events, Bhopal · 2020"
-     ]
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "Filed 2021",
-       "d": "Filed 2018"
-      }
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Light-weight cellular blocks for building construction",
-      "Bharat Navnirman, Bijnor · 2020"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Fly ash–sand–cement / lime brick machine (5,000 bricks / 8 h)",
-      "Diamond Engineering Corporation, Roorkee"
-     ]
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "Filed 2018",
-       "d": "Filed 2015"
-      }
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "Surficial geometric imperfection measurement device",
-      "Ocean Enterprises, Haridwar · 2025"
-     ]
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "Pipeline 2025",
-       "d": "Pipeline 2025"
-      }
-     ]
-    },
-    {
-     "type": "h",
-     "x": "MACHINES DEVELOPED FOR CONSTRUCTION"
-    },
-    {
-     "type": "p",
-     "x": "Affordable mobile crane · plastering machine · modified C-brick machine · underground boring machine · robotic sewer inspection & retrofit system"
-    },
-    {
-     "type": "p",
-     "x": "Pipeline"
-    }
-   ]
   ],
+  [
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "19",
+          "d": "Technology-transfer entries"
+        },
+        {
+          "v": "20",
+          "d": "Named recipient organisations"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "x": "TECHNOLOGIES TRANSFERRED TO INDUSTRY"
+    },
+    {
+      "type": "list",
+      "items": [
+        "3D PRINTED CONCRETE BLOCKS (2026) | Kamakshi Metal Building Products, Andhra Pradesh; Cretebots Digital Construction Pvt. Ltd., Pune",
+        "PH-LGS BUILDING SYSTEM – UP TO G+10 (2026) | Kamakshi Metal Building Products, Andhra Pradesh; Avabiz Ventures LLP, Nashik; Sam (India) Builtwell Pvt. Ltd., Dehradun; National Infra Industries Ltd., New Delhi; Ahluwalia Contracts India Limited, West Bengal; EON Engineering Solutions, Pune; Modern Prefab Systems Pvt. Ltd., Delhi; Himalayan Construction, Dehradun; Steelsoft Consulting Services, Pune; Nipani Infra and Industries Pvt. Ltd., Madhya Pradesh",
+        "LOW-COST FIRE TESTING SYSTEM (2026) | R J Infratech, New Delhi",
+        "SHEATHING-INTEGRATED LGS STRUCTURAL OPTIMIZATION (2026) | Steelsoft Consulting Services LLP, Pune",
+        "GEOMETRIC IMPERFECTION MEASUREMENT DEVICE (2025) | Ocean Enterprises, Haridwar",
+        "HEADED BARS MECHANICAL ANCHORAGE (2020) | B.G. Shirke Construction Technology Pvt. Ltd., Pune",
+        "LIGHTWEIGHT CELLULAR BLOCKS (2020) | Bharat Navnirman, Bijnor",
+        "FLY-ASH / SAND / CEMENT / LIME BRICK-MAKING MACHINE | Diamond Engineering Corporation, Roorkee | Capacity: 5,000 bricks in 8 hours",
+        "PREFABRICATED FOLDABLE COVID-19 MAKESHIFT HOSPITAL (2020) | Everest Industries, Roorkee; JT & Events, Bhopal"
+      ]
+    },
+    {
+      "type": "h",
+      "x": "INDUSTRY MEETS ORGANised"
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "3",
+          "d": "Industry meets organised"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "Emerging Technologies in Mass Housing Schemes | CSIR-CBRI, Roorkee | 2019",
+        "Innovative Building Materials and Construction Technologies for Mass Housing | India Habitat Centre, New Delhi | 2019",
+        "Building Materials and Disaster Mitigation Technologies | CSIR-CBRI, Roorkee | 2015"
+      ]
+    }
+  ]
+]
+,
   "imgs": []
  },
  "7": {
@@ -4480,50 +4435,103 @@ window.PPT_SLIDES = {
    "SOCIETAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "p",
-     "x": "2,364 buildings tagged across 9 wards: 34 demolish · 482 unusable · 984 assess further · 864 usable"
+      "type": "p",
+      "x": "2,364 buildings assessed across 9 wards. The assessment classifies buildings into four damage categories based on their observed condition and usability."
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       "Category",
-       "Indication",
-       "Suggested action"
-      ],
-      [
-       "1 Black",
-       "Demolish",
-       "Demolition of buildings marked under this category"
-      ],
-      [
-       "2 Red",
-       "Unusable",
-       "Demolition of buildings marked under this category"
-      ],
-      [
-       "3 Yellow",
-       "Assess further",
-       "In-situ repair or retrofitting after further assessment"
-      ],
-      [
-       "4 Green",
-       "Usable",
-       "None"
+      "type": "table",
+      "rows": [
+        [
+          "Category",
+          "Indication",
+          "Suggested action"
+        ],
+        [
+          "1 Black",
+          "Demolish",
+          "Demolition of buildings marked under this category"
+        ],
+        [
+          "2 Red",
+          "Unusable",
+          "Demolition of buildings marked under this category"
+        ],
+        [
+          "3 Yellow",
+          "Assess further",
+          "In-situ repair or retrofitting after further assessment"
+        ],
+        [
+          "4 Green",
+          "Usable",
+          "No immediate intervention indicated"
+        ]
       ]
-     ]
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "Risk zonation (high / medium / low) with damage points"
-    }
-   ]
   ],
+  [
+    {
+      "type": "p",
+      "x": "BUILDING DAMAGE DISTRIBUTION & ASSESSMENT FINDINGS"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Damage category",
+          "Buildings",
+          "Share"
+        ],
+        [
+          "Black - Demolish",
+          "34",
+          "1.44%"
+        ],
+        [
+          "Red - Unusable",
+          "482",
+          "20.39%"
+        ],
+        [
+          "Yellow - Assess further",
+          "984",
+          "41.62%"
+        ],
+        [
+          "Green - Usable",
+          "864",
+          "36.55%"
+        ],
+        [
+          "Total",
+          "2,364",
+          "100%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "x": "KEY FINDINGS"
+    },
+    {
+      "type": "p",
+      "x": "• 984 buildings (41.62%) require further structural assessment to determine appropriate repair or retrofitting measures."
+    },
+    {
+      "type": "p",
+      "x": "• 864 buildings (36.55%) are classified as usable."
+    },
+    {
+      "type": "p",
+      "x": "• 516 buildings (21.83%) fall under the demolish or unusable categories."
+    }
+  ]
+]
+,
   "imgs": [
    {
     "f": "s48_1.jpg"
@@ -4942,88 +4950,86 @@ window.PPT_SLIDES = {
    "TECHNOLOGICAL",
    "NATIONAL"
   ],
-  "cols": [
-   [
+ 
+"cols": [
+  [
     {
-     "type": "stats",
-     "items": [
-      {
-       "v": "4",
-       "d": "airports in different climatic zones"
-      }
-     ]
+      "type": "stats",
+      "items": [
+        {
+          "v": "4",
+          "d": "airports assessed across different climatic zones"
+        }
+      ]
     },
     {
-     "type": "h",
-     "x": "ACHIEVEMENTS"
+      "type": "h",
+      "x": "KEY ACHIEVEMENTS"
     },
     {
-     "type": "list",
-     "items": [
-      "Unified framework with performance specifications and tender-ready provisions",
-      "Field evidence: vibration monitoring & condition assessment at Chennai, Visakhapatnam, Dehradun, Shillong",
-      "Safety: fire and electrical findings ranked by consequence",
-      "QA/QC formats for acceptance, testing and verification"
-     ]
+      "type": "list",
+      "items": [
+        "Unified framework with performance specifications and tender-ready provisions",
+        "Field evidence: vibration monitoring and condition assessment at Chennai, Visakhapatnam, Dehradun and Shillong",
+        "Safety assessment: fire and electrical findings prioritised according to risk and consequence",
+        "Quality assurance: QA/QC formats for acceptance, testing and verification"
+      ]
     },
     {
-     "type": "list",
-     "items": [
-      "PROPOSED ASK",
-      "Proposed ask of MoCA: endorse the framework as the reference for India’s future Super Airports."
-     ]
+      "type": "h",
+      "x": "PROPOSED NATIONAL ADOPTION"
+    },
+    {
+      "type": "p",
+      "x": "Proposed ask of the Ministry of Civil Aviation (MoCA): endorse the framework as a reference for planning, design, construction and maintenance of India's future Super Airports."
     }
-   ],
-   [
-    {
-     "type": "p",
-     "x": "PM sector project · Airports · CSIR-CBRI for AAI  —  safe, serviceable, sustainable, comfortable, economical, low-maintenance and at par with global standards"
-    },
-    {
-     "type": "stats",
-     "items": [
-      {
-       "v": "4",
-       "d": "volumes: guidelines, vibration, condition, QA/QC"
-      },
-      {
-       "v": "9",
-       "d": "chapters from planning to AI"
-      },
-      {
-       "v": "11",
-       "d": "disciplines in one framework"
-      }
-     ]
-    },
-    {
-     "type": "h",
-     "x": "RECOMMENDATIONS"
-    },
-    {
-     "type": "h",
-     "x": "UNIQUE STRENGTHS"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Adopt the framework in AAI tenders and design briefs",
-      "Act first on exits, live terminals, damaged supports and Shillong fire systems",
-      "Correct Chennai cantilever vibration and Dehradun ceilings",
-      "Roll out a network audit, digital twins, AI and monitoring"
-     ]
-    },
-    {
-     "type": "list",
-     "items": [
-      "One framework from planning to lifecycle asset management",
-      "Evidence-based: measured in four climate settings",
-      "Global standards: IS/ISO 4866, ISO 10137, NBCS 2026, ECSBC 2024",
-      "Phased roadmap with prevention and implementation steps"
-     ]
-    }
-   ]
   ],
+  [
+    {
+      "type": "p",
+      "x": "A PM-sector initiative undertaken by CSIR-CBRI for the Airports Authority of India (AAI), developing a unified approach to safe, serviceable, sustainable, comfortable, economical and low-maintenance airports aligned with global standards."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "v": "4",
+          "d": "technical volumes: guidelines, vibration, condition assessment and QA/QC"
+        },
+        {
+          "v": "9",
+          "d": "chapters covering planning through artificial intelligence"
+        },
+        {
+          "v": "11",
+          "d": "engineering and operational disciplines integrated"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "ACTION PLAN",
+        "1. ADOPT: Incorporate the framework into AAI tenders, design briefs and project specifications.",
+        "2. PRIORITISE SAFETY: Address emergency exits, occupied terminals, damaged structural supports and fire-safety systems at Shillong.",
+        "3. RESOLVE IDENTIFIED DEFICIENCIES: Investigate Chennai cantilever vibration and Dehradun ceiling-related concerns.",
+        "4. IMPLEMENT NETWORK-WIDE: Undertake airport audits and introduce condition monitoring, digital twins and AI-assisted assessment."
+      ]
+    },
+    // {
+    //   "type": "list",
+    //   "items": [
+    //     "WHY THIS FRAMEWORK IS DISTINCTIVE",
+    //     "Integrated lifecycle approach: connects airport planning, design, construction, operation and asset management.",
+    //     "Field-validated: incorporates observations and measurements from four airports in different climatic settings.",
+    //     "Multidisciplinary: brings together 11 disciplines within one coordinated framework.",
+    //     "Standards-based: draws on IS/ISO 4866, ISO 10137, NBC 2026 and ECSBC 2024.",
+    //     "Implementation-oriented: provides a phased roadmap covering immediate interventions and long-term improvements."
+    //   ]
+    // }
+  ]
+],
+
   "imgs": [
    {
     "f": "s53_2.jpg",
@@ -6967,7 +6973,7 @@ window.PPT_SLIDES = {
     {
      "type": "chips",
      "items": [
-      "FIVE PRINCIPLES OF THE BOOK",
+      "FIVE PRINCIPLES OF THE BOOK :",
       "Safety",
       "Functionality",
       "Sustainability",
