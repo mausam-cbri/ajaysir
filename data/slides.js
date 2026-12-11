@@ -12,11 +12,11 @@ window.SLIDES = [
  },
  {
   "src": "assets/slides/pic3.jpg",
-  "label": "3D-Printed Concrete Blocks for Rural Housing"
+  "label": "India's first 3D printed rural house PMAY/G"
  },
  {
   "src": "assets/slides/pic4.jpg",
-  "label": "3D Concrete Printing for PMAY-G: Field Demonstration"
+  "label": "Demonstration and Technology Transfer of 3D Concrete Printing (3DCP) for PMAY-G "
  },
  {
   "src": "assets/slides/pic5.jpg",
@@ -32,7 +32,15 @@ window.SLIDES = [
 //  },
  {
   "src": "assets/slides/pic8.jpg",
-  "label": "Capitol Complex, Chandigarh"
+  "label": "Capitol Complex, Chandigarh: UNESCO World Heritage "
+ },
+  {
+  "src": "assets/slides/kedarnath11.jpeg",
+  "label": "Rehabilitation of Kedarnath Dham"
+ },
+  {
+  "src": "assets/slides/Kedarnath12.jpeg",
+  "label": "Rehabilitation of Kedarnath Dham"
  },
 //  {
 //   "src": "assets/slides/pic9.jpg",
@@ -48,7 +56,7 @@ window.SLIDES = [
  },
  {
   "src": "assets/slides/pic12.jpg",
-  "label": "STABLE Live Retrofits Across Three States"
+  "label": " STABLE Retrofit: Training & Demonstration  (Maharashtra)"
  },
  {
   "src": "assets/slides/pic13.jpg",
@@ -92,19 +100,19 @@ window.SLIDES = [
  },
  {
   "src": "assets/slides/pics2.jpg",
-  "label": "Research showcase"
+  "label": "Gateway and Circular Plaza"
  },
  {
   "src": "assets/slides/pics3.jpg",
-  "label": "Research showcase"
+  "label": "NEETF Lab"
  },
  {
   "src": "assets/slides/pics4.jpg",
-  "label": "Research showcase"
+  "label": "Rehabilitation of Kedarnath Dham"
  },
  {
   "src": "assets/slides/pics5.jpg",
-  "label": "Research showcase"
+  "label": "Joshimath Subsidence Zone: Mitigation, Recovery & Rehabilitation"
  },
 //  {
 //   "src": "assets/slides/pics6.jpg",
@@ -116,39 +124,39 @@ window.SLIDES = [
 //  },
  {
   "src": "assets/slides/pics8.jpg",
-  "label": "Research showcase"
+  "label": "BDL Lab"
  },
  {
   "src": "assets/slides/pics9.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/pics10.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/pics11.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/pics12.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/pics13.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/pics14.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Annual Conference 2026"
  },
  {
   "src": "assets/slides/library.jpg",
-  "label": "Nepal library inaugration"
+  "label": "Inaugration of TUCL"
  },
  {
   "src": "assets/slides/library1.jpg",
-  "label": "Nepal library inaugration"
+  "label": "Inaugration of TUCL, Nepal"
  },
  {
   "src": "assets/slides/nepal.jpg",
@@ -164,43 +172,43 @@ window.SLIDES = [
 //  },
  {
   "src": "assets/slides/pic16.jpg",
-  "label": "Research showcase"
+  "label": "StructE NATCON 2024"
  },
-//  {
-//   "src": "assets/slides/pic17.jpg",
-//   "label": "Research showcase"
-//  },
+ {
+  "src": "assets/slides/pic17.jpeg",
+  "label": "OHOW 2025 Malaysia"
+ },
  {
   "src": "assets/slides/pic18.jpg",
-  "label": "Research showcase"
+  "label": "Workshop on New Construction Technology & Best Practices"
  },
  {
   "src": "assets/slides/pic19.jpg",
-  "label": "Research showcase"
+  "label": "WCDM DRR Award under category (DISASTER PREPAREDNESS) 2025"
  },
  {
   "src": "assets/slides/pic20.jpg",
-  "label": "Research showcase"
+  "label": "Lecture in GEOTECH ASIA 2025"
  },
  {
   "src": "assets/slides/pic21.jpg",
-  "label": "Research showcase"
+  "label": "Global Housing Technology Challenge, Lucknow"
  },
  {
   "src": "assets/slides/pic22.jpg",
-  "label": "Research showcase"
+  "label": "Lecture in Gujarat Institute of Disaster Management"
  },
  {
   "src": "assets/slides/pic23.jpg",
-  "label": "Research showcase"
+  "label": "International Conference on “Evolving Landscape of Housing Finance Organized by National Housing Bank (NHB) & Asia Pacific Union for Housing Finance (APUHF)Bharat Mandapam"
  },
  {
   "src": "assets/slides/pic24.jpg",
-  "label": "Research showcase"
+  "label": "International Conference on “Evolving Landscape of Housing Finance Organized by National Housing Bank (NHB) & Asia Pacific Union for Housing Finance (APUHF)Bharat Mandapam"
  },
  {
   "src": "assets/slides/pic25.jpg",
-  "label": "Research showcase"
+  "label": "Workshop on Enhancing Structural Resilience & Urban Safety in Earthquake organized by Jammu and Kashmir State Disaster Management, Authority (JKSDMA) at Jammu."
  },
  {
   "src": "assets/slides/pic26.jpg",
@@ -208,31 +216,31 @@ window.SLIDES = [
  },
  {
   "src": "assets/slides/pic27.jpg",
-  "label": "Research showcase"
+  "label": "Lecture on the topic “Methods of Retrofitting & Rehabilitation of RCC/Masonry Structures” "
  },
  {
   "src": "assets/slides/pic28.jpg",
-  "label": "Research showcase"
+  "label": "ICI Hyderabad, MAST-2026"
  },
  {
   "src": "assets/slides/pic29.jpg",
-  "label": "Research showcase"
+  "label": "Demonstration and Technology Transfer of 3D Concrete Printing (3DCP) for PMAY-G Housing for Andhra Pradesh"
  },
 //  {
 //   "src": "assets/slides/pic30.jpg",
 //   "label": "Research showcase"
 //  },
-//  {
-//   "src": "assets/slides/pic31.jpg",
-//   "label": "Research showcase"
-//  },
+ {
+  "src": "assets/slides/pic31.jpeg",
+  "label": "Seminar on Rural Tourism in India Indigenous Craft and Recovery in Village,Nepal"
+ },
 //  {
 //   "src": "assets/slides/pic32.jpg",
 //   "label": "Research showcase"
 //  },
  {
   "src": "assets/slides/pic33.jpg",
-  "label": "Research showcase"
+  "label": "Lecture in SPARC, IIT Roorkee"
  },
 //  {
 //   "src": "assets/slides/pic34.jpg",
@@ -244,11 +252,11 @@ window.SLIDES = [
 //  },
  {
   "src": "assets/slides/pic36.jpg",
-  "label": "Research showcase"
+  "label": "WCDM DRR Award under category (DISASTER PREPAREDNESS) 2025"
  },
  {
   "src": "assets/slides/pic37.jpg",
-  "label": "Research showcase"
+  "label": "Seismic Academy Conference 2026"
  },
 //  {
 //   "src": "assets/slides/pic38.jpg",
@@ -260,22 +268,22 @@ window.SLIDES = [
 //  },
  {
   "src": "assets/slides/pic40.jpg",
-  "label": "Research showcase"
+  "label": "Nirma University, Ahmedabad"
  },
  {
   "src": "assets/slides/pic41.jpg",
-  "label": "Research showcase"
+  "label": "Uttarakhand SDMA"
  },
  {
   "src": "assets/slides/pic42.jpg",
-  "label": "Research showcase"
+  "label": "Webinar on The Venezuela Earthquake"
  },
  {
   "src": "assets/slides/pic43.jpg",
-  "label": "Research showcase"
+  "label": "IDDRR-2026"
  },
  {
   "src": "assets/slides/pic44.jpg",
-  "label": "Research showcase"
+  "label": "IDDRR-2026"
  }
 ];
